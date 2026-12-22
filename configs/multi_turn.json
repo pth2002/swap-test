@@ -1,0 +1,232 @@
+{
+  "inputs": {
+    "multi_turn_pairs": "data/multi_turn_pairs.json",
+    "multi_turn_prompt": "data/bfcl/BFCL_v3_multi_turn_base.json",
+    "multi_turn_answer": "data/bfcl/possible_answer/BFCL_v3_multi_turn_base.json",
+    "function_doc_root": "data/bfcl/multi_turn_func_doc"
+  },
+  "models": {
+    "hammer21_7b": {
+      "repo_id": "MadeAgents/Hammer2.1-7b",
+      "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+      "adapter": "hammer"
+    },
+    "xlam2_8b": {
+      "repo_id": "Salesforce/Llama-xLAM-2-8b-fc-r",
+      "revision": "a0efe39a575ef33d1d233cb2e799ae053b636c0e",
+      "adapter": "salesforce_llama"
+    },
+    "qwen3_4b": {
+      "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "adapter": "qwen_fc"
+    },
+    "qwen3_8b": {
+      "repo_id": "Qwen/Qwen3-8B",
+      "revision": null,
+      "source": "ModelScope, master",
+      "adapter": "qwen3_nothink",
+      "files_sha256": {
+        "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+        "configuration.json": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model-00001-of-00005.safetensors": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+        "model-00002-of-00005.safetensors": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+        "model-00003-of-00005.safetensors": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+        "model-00004-of-00005.safetensors": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+        "model-00005-of-00005.safetensors": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+        "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "toolace2_8b": {
+      "repo_id": "Team-ACE/ToolACE-2-Llama-3.1-8B",
+      "revision": "06c43a399fa3a3e3d553d4f5b58f5f082a5b7cb8",
+      "adapter": "native_toolace2"
+    },
+    "watt_tool_8b": {
+      "repo_id": "watt-ai/watt-tool-8B",
+      "revision": "e966e34a21f2cb17a6c3e8bc2209a2faed9268fb",
+      "adapter": "bfcl_llama_prompt"
+    },
+    "functionary_small_v31": {
+      "repo_id": "meetkai/functionary-small-v3.1",
+      "revision": "8e43bc1d2e259b91799e704c410a95b8ca458121",
+      "adapter": "native_functionary",
+      "trust_remote_code": true
+    },
+    "granite31_8b": {
+      "repo_id": "ibm-granite/granite-3.1-8b-instruct",
+      "revision": "4009206d5fc95d2e65a7b7633e159d6e97e25d35",
+      "adapter": "bfcl_granite3_fc"
+    }
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_use_double_quant": true
+  },
+  "units": {
+    "certified_hammer21_7b": {
+      "experiment": "certified",
+      "model": "hammer21_7b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_qwen3_4b": {
+      "experiment": "certified",
+      "model": "qwen3_4b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_qwen3_8b": {
+      "experiment": "certified",
+      "model": "qwen3_8b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_watt_tool_8b": {
+      "experiment": "certified",
+      "model": "watt_tool_8b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_toolace2_8b": {
+      "experiment": "certified",
+      "model": "toolace2_8b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_functionary_small_v31": {
+      "experiment": "certified",
+      "model": "functionary_small_v31",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_granite31_8b": {
+      "experiment": "certified",
+      "model": "granite31_8b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_hammer21_7b_native_history": {
+      "experiment": "certified",
+      "model": "hammer21_7b",
+      "quant": "nf4",
+      "history_format": "hammer_fenced",
+      "sides": [
+        "uv",
+        "vu"
+      ]
+    },
+    "certified_xlam2_8b": {
+      "experiment": "certified",
+      "model": "xlam2_8b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_hammer21_7b_full_precision": {
+      "experiment": "certified",
+      "model": "hammer21_7b",
+      "quant": "bf16",
+      "sides": [
+        "uv",
+        "vu"
+      ]
+    },
+    "certified_xlam2_8b_full_precision": {
+      "experiment": "certified",
+      "model": "xlam2_8b",
+      "quant": "bf16",
+      "sides": [
+        "uv",
+        "vu"
+      ]
+    },
+    "own_calls_hammer21_7b": {
+      "experiment": "own_calls",
+      "model": "hammer21_7b",
+      "quant": "nf4"
+    },
+    "own_calls_xlam2_8b": {
+      "experiment": "own_calls",
+      "model": "xlam2_8b",
+      "quant": "nf4"
+    },
+    "own_calls_qwen3_4b": {
+      "experiment": "own_calls",
+      "model": "qwen3_4b",
+      "quant": "nf4"
+    },
+    "own_calls_qwen3_8b": {
+      "experiment": "own_calls",
+      "model": "qwen3_8b",
+      "quant": "nf4"
+    },
+    "own_calls_watt_tool_8b": {
+      "experiment": "own_calls",
+      "model": "watt_tool_8b",
+      "quant": "nf4"
+    },
+    "own_calls_toolace2_8b": {
+      "experiment": "own_calls",
+      "model": "toolace2_8b",
+      "quant": "nf4"
+    },
+    "own_calls_functionary_small_v31": {
+      "experiment": "own_calls",
+      "model": "functionary_small_v31",
+      "quant": "nf4"
+    },
+    "own_calls_granite31_8b": {
+      "experiment": "own_calls",
+      "model": "granite31_8b",
+      "quant": "nf4"
+    }
+  },
+  "generation": {
+    "decoding": "greedy",
+    "max_new_tokens": 256,
+    "batch_size": 8
+  },
+  "rollout": {
+    "max_steps": 10,
+    "max_consecutive_error_steps": 2
+  }
+}

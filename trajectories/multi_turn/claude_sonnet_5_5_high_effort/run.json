@@ -1,0 +1,19 @@
+{
+ "model": "claude_sonnet_5_5_high_effort",
+ "api_model_id": "anthropic/claude-sonnet-5.5",
+ "temperature": 0.0,
+ "max_tokens": 4096,
+ "reasoning": {
+  "effort": "high"
+ },
+ "adapter": "api_openai",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ },
+ "sides": [
+  "uv",
+  "vu",
+  "uv_rep"
+ ]
+}

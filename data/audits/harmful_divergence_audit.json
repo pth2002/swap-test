@@ -1,0 +1,403 @@
+{
+ "description": "Blind audit of 50 of the 209 harmful divergences of Hammer2.1-7B on the single-turn pairs. Program labels were hidden from the reviewer.",
+ "sampling": "sort the 209 cases by (pair_id, task_id, category), then random.Random(20260730).sample(range(209), 50)",
+ "records": [
+  {
+   "pair_id": "parallel_multiple_46__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_165__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "malformed_continuation",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_177__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_33__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_137__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_177__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_114__3_5",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_63__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_147__0_2",
+   "harmful": false,
+   "types": []
+  },
+  {
+   "pair_id": "parallel_93__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_142__1_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_154__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_119__1_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_95__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_137__2_3",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_66__1_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_147__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_75__1_3",
+   "harmful": true,
+   "types": [
+    "argument_drift"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_126__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_109__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_7__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_127__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_129__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_22__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_60__1_2",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue",
+    "continuation_set_divergence"
+   ]
+  },
+  {
+   "pair_id": "parallel_7__1_2",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue",
+    "continuation_set_divergence"
+   ]
+  },
+  {
+   "pair_id": "parallel_183__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_191__1_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_98__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_46__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_19__1_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_127__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_119__2_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_111__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_8__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_91__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_194__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_98__2_3",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue",
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_91__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_111__2_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_137__1_3",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_105__1_2",
+   "harmful": true,
+   "types": [
+    "argument_drift",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_116__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_74__1_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_144__1_3",
+   "harmful": true,
+   "types": [
+    "duplicate_reissue",
+    "continuation_set_divergence"
+   ]
+  },
+  {
+   "pair_id": "parallel_154__0_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_154__0_3",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_37__1_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_multiple_46__0_1",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  },
+  {
+   "pair_id": "parallel_33__1_2",
+   "harmful": true,
+   "types": [
+    "premature_answer",
+    "order_sensitive_omission"
+   ]
+  }
+ ]
+}

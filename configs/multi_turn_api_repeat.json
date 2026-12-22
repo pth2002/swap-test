@@ -1,0 +1,98 @@
+{
+  "inputs": {
+    "multi_turn_pairs": "data/multi_turn_pairs.json",
+    "multi_turn_prompt": "data/bfcl/BFCL_v3_multi_turn_base.json",
+    "multi_turn_answer": "data/bfcl/possible_answer/BFCL_v3_multi_turn_base.json",
+    "function_doc_root": "data/bfcl/multi_turn_func_doc"
+  },
+  "models": {
+    "deepseek_v4_flash": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 8,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "deepseek/deepseek-v4-flash",
+      "provider_routing": {
+        "order": [
+          "relace"
+        ],
+        "allow_fallbacks": false
+      }
+    },
+    "gpt_6_1_sol": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 16,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "openai/gpt-6.1-sol",
+      "reasoning": {
+        "effort": "low"
+      },
+      "provider_routing": {
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false
+      }
+    },
+    "claude_sonnet_5_5": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 24,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "prompt_cache": "anthropic",
+      "reasoning": {
+        "effort": "low"
+      },
+      "provider_routing": {
+        "order": [
+          "claude-on-aws"
+        ],
+        "allow_fallbacks": false
+      }
+    }
+  },
+  "units": {
+    "certified_deepseek_v4_flash": {
+      "experiment": "certified",
+      "model": "deepseek_v4_flash",
+      "sides": [
+        "uv",
+        "uv_rep",
+        "vu",
+        "vu_rep"
+      ]
+    },
+    "certified_gpt_6_1_sol": {
+      "experiment": "certified",
+      "model": "gpt_6_1_sol",
+      "sides": [
+        "uv",
+        "uv_rep",
+        "vu",
+        "vu_rep"
+      ]
+    },
+    "certified_claude_sonnet_5_5": {
+      "experiment": "certified",
+      "model": "claude_sonnet_5_5",
+      "sides": [
+        "uv",
+        "uv_rep",
+        "vu",
+        "vu_rep"
+      ]
+    }
+  },
+  "rollout": {
+    "max_steps": 10,
+    "max_consecutive_error_steps": 2
+  }
+}

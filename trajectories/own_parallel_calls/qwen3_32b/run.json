@@ -1,0 +1,26 @@
+{
+ "model": "qwen3_32b",
+ "repo_id": "Qwen/Qwen3-32B",
+ "revision": null,
+ "source": "ModelScope, master",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 4,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "qwen3_nothink",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ },
+ "libraries": {
+  "accelerate": "1.14.0",
+  "bitsandbytes": "0.49.2",
+  "numpy": "2.3.2",
+  "tokenizers": "0.22.2",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.12.0"
+ }
+}

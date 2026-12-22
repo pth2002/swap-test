@@ -1,0 +1,17 @@
+{
+ "model": "watt_tool_8b",
+ "repo_id": "watt-ai/watt-tool-8B",
+ "revision": "e966e34a21f2cb17a6c3e8bc2209a2faed9268fb",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 8,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "bfcl_llama_prompt",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "qwen3_4b",
+ "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
+ "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 8,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "qwen_fc",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ },
+ "sides": [
+  "uv",
+  "vu",
+  "uv_rep"
+ ]
+}

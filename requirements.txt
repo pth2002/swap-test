@@ -1,0 +1,4 @@
+# reproduce.py. Checked with Python 3.12, numpy 1.26.4, scipy 1.17.1 and matplotlib 3.9.2.
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8

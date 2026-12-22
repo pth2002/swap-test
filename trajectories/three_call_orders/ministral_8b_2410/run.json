@@ -1,0 +1,11 @@
+{
+ "model": "ministral_8b_2410",
+ "repo_id": "mistralai/Ministral-8B-Instruct-2410",
+ "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+ "adapter": "native_mistral_fc",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "model": "claude_sonnet_5_5",
+ "api_model_id": "anthropic/claude-sonnet-5.5",
+ "adapter": "api_openai",
+ "temperature": 0.0,
+ "max_tokens": 768,
+ "reasoning": {
+  "effort": "low"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "hammer21_7b",
+ "repo_id": "MadeAgents/Hammer2.1-7b",
+ "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+ "adapter": "hammer",
+ "quantization": {
+  "bnb_4bit_compute_dtype": "bfloat16",
+  "bnb_4bit_quant_type": "nf4",
+  "bnb_4bit_use_double_quant": true,
+  "load_in_4bit": true
+ },
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "generation_unswapped_tasks": {
+  "decoding": "greedy",
+  "max_new_tokens": 512
+ }
+}

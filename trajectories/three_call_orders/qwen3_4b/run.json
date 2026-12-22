@@ -1,0 +1,11 @@
+{
+ "model": "qwen3_4b",
+ "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
+ "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+ "adapter": "qwen_fc",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "hammer21_7b",
+ "repo_id": "MadeAgents/Hammer2.1-7b",
+ "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+ "adapter": "hammer",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

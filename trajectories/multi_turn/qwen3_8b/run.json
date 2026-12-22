@@ -1,0 +1,23 @@
+{
+ "model": "qwen3_8b",
+ "repo_id": "Qwen/Qwen3-8B",
+ "revision": null,
+ "source": "ModelScope, master (file hashes in configs/multi_turn.json)",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 8,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "qwen3_nothink",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ },
+ "sides": [
+  "uv",
+  "vu",
+  "uv_rep"
+ ]
+}

@@ -1,0 +1,8 @@
+# Running the open models. These are the library versions of the released trajectories (Python 3.12, CUDA 12.8).
+-r requirements.txt
+torch==2.8.0
+transformers==5.12.0
+tokenizers==0.22.2
+accelerate==1.14.0
+bitsandbytes==0.49.2
+numpy==2.3.2

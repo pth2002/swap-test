@@ -1,0 +1,17 @@
+{
+ "model": "toolace2_8b",
+ "repo_id": "Team-ACE/ToolACE-2-Llama-3.1-8B",
+ "revision": "06c43a399fa3a3e3d553d4f5b58f5f082a5b7cb8",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 8,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "native_toolace2",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "deepseek_v4_flash",
+ "api_model_id": "deepseek/deepseek-v4-flash",
+ "temperature": 0.0,
+ "max_tokens": 768,
+ "adapter": "api_openai",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ }
+}

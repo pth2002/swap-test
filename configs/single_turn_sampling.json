@@ -1,0 +1,17 @@
+{
+  "single_turn_config": "configs/single_turn.json",
+  "subset": "data/single_turn_sampling_subset.json",
+  "decoding": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "top_k": 0,
+    "max_new_tokens": 256,
+    "generation_seeds": [
+      20260809,
+      20260810,
+      20260811
+    ],
+    "pair_seed_derivation": "first 8 bytes of sha256(generation_seed NUL pair_id), reduced modulo 2^31-1"
+  }
+}

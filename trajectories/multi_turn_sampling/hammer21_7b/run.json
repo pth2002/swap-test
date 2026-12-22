@@ -1,0 +1,45 @@
+{
+ "model": "hammer21_7b",
+ "repo_id": "MadeAgents/Hammer2.1-7b",
+ "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+ "adapter": "hammer",
+ "quant": "nf4",
+ "history_format": "default",
+ "decoding": {
+  "mode": "sample",
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "top_k": 0,
+  "seed_derivation": "first 8 bytes of sha256(base_seed NUL model NUL pair_id NUL side NUL step) mod 2^63-1, one torch.Generator per row per step",
+  "base_seed": 20261121,
+  "common_random_numbers": false
+ },
+ "sides": [
+  "uv_s1",
+  "uv_s2",
+  "uv_s3",
+  "uv_s4",
+  "uv_s5",
+  "vu_s1",
+  "vu_s2",
+  "vu_s3",
+  "vu_s4",
+  "vu_s5"
+ ],
+ "rollout": {
+  "max_steps": 10,
+  "max_consecutive_error_steps": 2
+ },
+ "generation": {
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "libraries": {
+  "torch": "2.8.0+cu128",
+  "transformers": "5.12.0",
+  "bitsandbytes": "0.49.2",
+  "accelerate": "1.14.0",
+  "tokenizers": "0.22.2",
+  "numpy": "2.3.2"
+ }
+}

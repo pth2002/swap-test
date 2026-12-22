@@ -1,0 +1,10 @@
+{
+ "model": "gpt_6_1_sol",
+ "api_model_id": "openai/gpt-6.1-sol",
+ "adapter": "api_openai",
+ "temperature": 0.0,
+ "max_tokens": 768,
+ "reasoning": {
+  "effort": "low"
+ }
+}

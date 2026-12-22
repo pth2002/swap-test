@@ -1,0 +1,57 @@
+{
+  "pairs": "data/single_turn_pairs.json",
+  "bfcl": {
+    "repository": "https://github.com/ShishirPatil/gorilla",
+    "tag": "v1.3",
+    "commit": "ea13468e4423454d0c213704fb87cf7cb3990433",
+    "data_root": "data/bfcl",
+    "categories": {
+      "parallel": {
+        "prompt_file": "BFCL_v3_parallel.json",
+        "prompt_sha256": "79edd402e64642bd4d512b00a282ff9f964901882fd6d039bb0b709196c43dd3",
+        "answer_file": "possible_answer/BFCL_v3_parallel.json",
+        "answer_sha256": "afefc21429bb66ba517723f290aa9ca7848a2c1d278b43ce09f62c9c1957118f"
+      },
+      "parallel_multiple": {
+        "prompt_file": "BFCL_v3_parallel_multiple.json",
+        "prompt_sha256": "a979e3d4dc5758ebf9bfbf0814610089a9b5a12d035e1193985ab5ddaddc49c4",
+        "answer_file": "possible_answer/BFCL_v3_parallel_multiple.json",
+        "answer_sha256": "58d97843f84a574503dd8f811937cc0818d0353ea75fc57ba33b8beaa1839b37"
+      }
+    }
+  },
+  "models": {
+    "qwen3_4b": {
+      "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "adapter": "qwen_fc"
+    },
+    "xlam2_8b": {
+      "repo_id": "Salesforce/Llama-xLAM-2-8b-fc-r",
+      "revision": "a0efe39a575ef33d1d233cb2e799ae053b636c0e",
+      "adapter": "salesforce_llama"
+    },
+    "hammer21_7b": {
+      "repo_id": "MadeAgents/Hammer2.1-7b",
+      "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+      "adapter": "hammer"
+    }
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_use_double_quant": true
+  },
+  "unswapped_tasks": {
+    "format_accuracy_min": 0.9,
+    "task_accuracy_min": 0.5,
+    "max_new_tokens": 512,
+    "batch_size": 4
+  },
+  "swap_test": {
+    "max_new_tokens": 256,
+    "batch_size": 4,
+    "pair_batch_size_first_token": 2
+  }
+}

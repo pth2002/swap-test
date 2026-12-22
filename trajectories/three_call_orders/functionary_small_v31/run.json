@@ -1,0 +1,11 @@
+{
+ "model": "functionary_small_v31",
+ "repo_id": "meetkai/functionary-small-v3.1",
+ "revision": "8e43bc1d2e259b91799e704c410a95b8ca458121",
+ "adapter": "native_functionary",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

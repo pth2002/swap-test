@@ -1,0 +1,12 @@
+{
+ "model": "qwen3_32b",
+ "repo_id": "Qwen/Qwen3-32B",
+ "revision": null,
+ "source": "ModelScope, master",
+ "adapter": "qwen3_nothink",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

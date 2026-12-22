@@ -1,0 +1,305 @@
+{
+ "description": "Blind audit of 50 certified single-turn pairs, drawn at random before any model output existed.",
+ "records": [
+  {
+   "pair_id": "parallel_171__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_159__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_148__2_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_148__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_75__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_179__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_34__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_83__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_154__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_198__2_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_15__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_3__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_92__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_151__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_119__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_116__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_177__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_64__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_35__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_72__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_190__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_33__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_100__1_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_191__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_56__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_72__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_8__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_178__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_108__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_144__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_115__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_74__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_185__2_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_170__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_177__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_129__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_26__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_174__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_15__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_142__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_32__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_75__0_4",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_129__2_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_59__1_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_58__0_1",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_49__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_123__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_multiple_75__1_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_22__0_2",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  },
+  {
+   "pair_id": "parallel_98__0_3",
+   "no_dataflow": true,
+   "no_write_conflict": true,
+   "commute": true
+  }
+ ]
+}

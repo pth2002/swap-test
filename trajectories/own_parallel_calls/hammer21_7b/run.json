@@ -1,0 +1,17 @@
+{
+ "model": "hammer21_7b",
+ "repo_id": "MadeAgents/Hammer2.1-7b",
+ "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+ "quant": "nf4",
+ "history_format": "default",
+ "generation": {
+  "batch_size": 8,
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "adapter": "hammer",
+ "rollout": {
+  "max_consecutive_error_steps": 2,
+  "max_steps": 10
+ }
+}

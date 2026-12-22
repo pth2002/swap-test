@@ -1,0 +1,11 @@
+{
+ "model": "xlam2_8b",
+ "repo_id": "Salesforce/Llama-xLAM-2-8b-fc-r",
+ "revision": "a0efe39a575ef33d1d233cb2e799ae053b636c0e",
+ "adapter": "salesforce_llama",
+ "quant": "nf4",
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ }
+}

@@ -1,0 +1,3184 @@
+[
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "cd(folder='document')",
+  "call_v": "mkdir(dir_name='temp')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "mkdir(dir_name='temp')",
+  "call_v": "mv(source='final_report.pdf', destination='temp')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "cd(folder='temp')",
+  "call_v": "grep(file_name='final_report.pdf',pattern='budget analysis')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "cd(folder='..')",
+  "call_v": "mv(source='previous_report.pdf',destination='temp')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "mv(source='previous_report.pdf',destination='temp')",
+  "call_v": "cd(folder='temp')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_0",
+  "call_u": "cd(folder='temp')",
+  "call_v": "diff(file_name1='final_report.pdf',file_name2='previous_report.pdf')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_1",
+  "call_u": "cd(folder='workspace')",
+  "call_v": "mv(source='log.txt',destination='archive')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_1",
+  "call_u": "cd(folder='archive')",
+  "call_v": "grep(file_name='log.txt',pattern='Error')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_10",
+  "call_u": "cd(folder='workspace')",
+  "call_v": "mkdir(dir_name='Projects')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_10",
+  "call_u": "mv(source='proposal.docx',destination='Projects')",
+  "call_v": "cd(folder='Projects')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_10",
+  "call_u": "cd(folder='Projects')",
+  "call_v": "mv(source='proposal.docx',destination='final_proposal_2024')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_10",
+  "call_u": "touch(file_name='summary.txt')",
+  "call_v": "echo(content='Hello',file_name='summary.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_10",
+  "call_u": "echo(content='Hello',file_name='summary.txt')",
+  "call_v": "diff(file_name1='note.md',file_name2='summary.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_101",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_102",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_103",
+  "call_u": "get_stock_info('OMEG')",
+  "call_v": "place_order(order_type='Buy',symbol='OMEG',price=457.23,amount=150)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_104",
+  "call_u": "add_to_watchlist(stock='QUAS')",
+  "call_v": "get_watchlist()",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_105",
+  "call_u": "get_available_stocks('Technology')",
+  "call_v": "add_to_watchlist(stock='AAPL')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_105",
+  "call_u": "add_to_watchlist(stock='AAPL')",
+  "call_v": "add_to_watchlist(stock='GOOG')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_105",
+  "call_u": "add_to_watchlist(stock='GOOG')",
+  "call_v": "add_to_watchlist(stock='MSFT')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_106",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_108",
+  "call_u": "get_stock_info(symbol='NVDA')",
+  "call_v": "place_order(order_type='Buy',symbol='NVDA',price=220.34,amount=50)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_110",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_110",
+  "call_u": "ticket_login(username='user123', password='12345')",
+  "call_v": "create_ticket(title='Urgent: Transaction Issue',description='There is an issue with a recent transaction involving a canceled buy order for 100 shares of AAPL and I am requesting confirmation of the cancellation along with an account summary.',priority=3)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_113",
+  "call_u": "get_watchlist()",
+  "call_v": "get_stock_info(symbol='NVDA')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_113",
+  "call_u": "get_stock_info(symbol='NVDA')",
+  "call_v": "get_stock_info(symbol='QUAS')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_115",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_118",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_12",
+  "call_u": "cd(folder='Documents')",
+  "call_v": "touch(file_name='summary.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_120",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_120",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_121",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=150)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_121",
+  "call_u": "get_account_info()",
+  "call_v": "make_transaction(account_id=12345,xact_type='withdrawal',amount=500)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_122",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_123",
+  "call_u": "get_account_info()",
+  "call_v": "get_stock_info(symbol='TSLA')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_123",
+  "call_u": "get_stock_info(symbol='TSLA')",
+  "call_v": "place_order(order_type='Buy',symbol='TSLA',price=667.92,amount=150)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_124",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_124",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_125",
+  "call_u": "get_stock_info(symbol='ALPH')",
+  "call_v": "place_order(order_type='Buy',symbol='ALPH',price=1320.45,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_126",
+  "call_u": "get_stock_info(symbol='XYZ')",
+  "call_v": "place_order(order_type='Buy',symbol='XYZ',price=150.0,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_127",
+  "call_u": "get_stock_info(symbol='BDX')",
+  "call_v": "place_order(order_type='Buy',symbol='BDX',price=250.0,amount=150)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_128",
+  "call_u": "get_current_time()",
+  "call_v": "get_available_stocks(sector='Technology')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_128",
+  "call_u": "get_stock_info(symbol='MSFT')",
+  "call_v": "place_order(order_type='Buy',symbol='MSFT',price=310.23,amount=150)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_129",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_129",
+  "call_u": "get_stock_info(symbol='NVDA')",
+  "call_v": "place_order(order_type='Buy',symbol='NVDA',price=220.34,amount=120)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_13",
+  "call_u": "cd(folder='documents')",
+  "call_v": "tail(file_name='report.txt',lines=1)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_130",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_132",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_132",
+  "call_u": "get_stock_info(symbol='SYNX')",
+  "call_v": "add_to_watchlist(stock='SYNX')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_133",
+  "call_u": "add_to_watchlist(stock='AAPL')",
+  "call_v": "get_watchlist()",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_134",
+  "call_u": "get_stock_info(symbol='QUAS')",
+  "call_v": "add_to_watchlist(stock='QUAS')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_134",
+  "call_u": "get_order_details(order_id=12446)",
+  "call_v": "cancel_order(order_id=12446)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_135",
+  "call_u": "add_to_watchlist(stock='ZETA')",
+  "call_v": "get_watchlist()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_135",
+  "call_u": "get_available_stocks(sector='Technology')",
+  "call_v": "get_stock_info(symbol='NVDA')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_136",
+  "call_u": "get_stock_info(symbol='ZETA')",
+  "call_v": "place_order(order_type='Buy',symbol='ZETA',price=150.75,amount=50)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_14",
+  "call_u": "cd(folder='ResearchDocs')",
+  "call_v": "find(path='.',name='report.csv')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_14",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "add_contact(user_name='John Levy')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_14",
+  "call_u": "add_contact(user_name='John Levy')",
+  "call_v": "send_message(receiver_id='USR005',message='Latest Quarter Performance has been well.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_141",
+  "call_u": "get_stock_info(symbol='GOOG')",
+  "call_v": "place_order(order_type='Buy',symbol='GOOG',price=2840.34,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_143",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "get_account_info()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_143",
+  "call_u": "get_account_info()",
+  "call_v": "send_message(receiver_id='USR003',message='My strategy is shifting due to recent market movements and the cancellation of a specific order. Current balance in my account is $10000.')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_144",
+  "call_u": "get_current_time()",
+  "call_v": "update_market_status(current_time_str='10:30 AM')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_146",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=50)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_147",
+  "call_u": "get_stock_info(symbol='OMEG')",
+  "call_v": "post_tweet(content='Omega Industries is skyrocketing at $457.23 per share! The tech industry evolution is electrifying, and we are just getting started.',tags=['#TechBoom'],mentions=['@industryexperts'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_148",
+  "call_u": "get_stock_info(symbol='AAPL')",
+  "call_v": "place_order(order_type='Buy',symbol='AAPL',price=227.16,amount=100)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_15",
+  "call_u": "wc(file_name='DataSet1.csv',mode='l')",
+  "call_v": "wc(file_name='DataSet1.csv',mode='w')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_15",
+  "call_u": "wc(file_name='DataSet1.csv',mode='w')",
+  "call_v": "wc(file_name='DataSet1.csv',mode='c')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_150",
+  "call_u": "compute_exchange_rate(base_currency='GBP', target_currency='USD', value=15400.0)",
+  "call_v": "set_budget_limit(access_token='abc123token', budget_limit=22000.0)",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_151",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='LAX', travel_date='2024-11-10', travel_class='business')",
+  "call_v": "compute_exchange_rate(base_currency='USD', target_currency='EUR', value=400.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_151",
+  "call_u": "compute_exchange_rate(base_currency='USD', target_currency='EUR', value=400.0)",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='144756014165', travel_date='2024-11-10', travel_from='SFO', travel_to='LAX', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_151",
+  "call_u": "authenticate_twitter(username='john',password='john1234')",
+  "call_v": "post_tweet(content='Just cancelled my trip to LA',tags=['#TravelUpdate','#BusinessTrip'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_152",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='ORD', travel_date='2024-11-15', travel_class='first')",
+  "call_v": "book_flight(access_token='secureAccessToken12345',card_id='144756014165', travel_date='2024-11-15', travel_from='SFO', travel_to='ORD', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_152",
+  "call_u": "ticket_login(username='mthompson', password='securePass123')",
+  "call_v": "create_ticket(title='Flight Cancellation Alert', description='Request to cancel.',priority=5)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_155",
+  "call_u": "get_flight_cost(travel_from='LAX', travel_to='JFK', travel_date='2024-11-15', travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='id15583', travel_date='2024-11-15', travel_from='LAX', travel_to='JFK', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_156",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='LAX', travel_date='2024-10-15', travel_class='first')",
+  "call_v": "book_flight(access_token='abc123xyz456', card_id='travel_card_12345', travel_date='2024-10-15', travel_from='SFO', travel_to='LAX', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_156",
+  "call_u": "ticket_login(username='mthompson', password='securePass123')",
+  "call_v": "create_ticket(title='Urgent Flight Issue', priority=4)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_158",
+  "call_u": "get_flight_cost(travel_from='JFK',travel_to='LAX',travel_date='2024-10-15',travel_class='first')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='primary', travel_date='2024-10-15', travel_from='JFK',travel_to='LAX',travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_159",
+  "call_u": "list_all_airports()",
+  "call_v": "get_flight_cost(travel_from='RMS', travel_to='SBK', travel_date='2024-11-15', travel_class='economy')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_16",
+  "call_u": "cd(folder='research')",
+  "call_v": "cp(source='research_notes.txt',destination='archives')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_16",
+  "call_u": "cp(source='research_notes.txt',destination='archives')",
+  "call_v": "cd(folder='archives')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_16",
+  "call_u": "cd(folder='archives')",
+  "call_v": "mv(source='research_notes.txt',destination='2024_research_backup.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_160",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=20000.0)",
+  "call_v": "set_budget_limit(access_token='abc123xyz', budget_limit=2857.14)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_162",
+  "call_u": "compute_exchange_rate(base_currency='USD', target_currency='RMB', value=420.0)",
+  "call_v": "set_budget_limit(access_token='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9', budget_limit=2940.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_163",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='LAX', travel_date='2024-11-16', travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='AMEX123456789', travel_date='2024-11-16', travel_from='SFO', travel_to='LAX', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_164",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=10000.0)",
+  "call_v": "set_budget_limit(access_token='abc123', budget_limit=1428.57)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_165",
+  "call_u": "set_budget_limit(access_token='abc123xyz',budget_limit=1000)",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='primary', travel_date='2024-12-15', travel_from='CRH', travel_to='HKG', travel_class='economy')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_167",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=20000.0)",
+  "call_v": "set_budget_limit(access_token='abc123xyz456', budget_limit=2857.14)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_168",
+  "call_u": "message_login(user_id='USR100145')",
+  "call_v": "send_message(receiver_id='travel_advisor', message='Details regarding problems faced with the flight booking transaction.')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_169",
+  "call_u": "book_flight(access_token='2278-9812-3456-4567', card_id='card_6789', travel_date='2024-11-10', travel_from='RMS', travel_to='LAX', travel_class='business')",
+  "call_v": "retrieve_invoice(access_token='2278-9812-3456-4567', booking_id='3426812')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_17",
+  "call_u": "cd(folder='project')",
+  "call_v": "cat(file_name='test_report.docx')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_17",
+  "call_u": "add_contact(user_name='Kelly')",
+  "call_v": "send_message(receiver_id='USR005',message='Kelly Total Score: 96')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_17",
+  "call_u": "send_message(receiver_id='USR005',message='Kelly Total Score: 96')",
+  "call_v": "view_messages_sent()",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_170",
+  "call_u": "get_flight_cost(travel_from='SFO',travel_to='LAX',travel_date='2024-11-15',travel_class='first')",
+  "call_v": "book_flight(access_token='access_token_abc123', card_id='card123', travel_date='2024-11-15', travel_from='SFO', travel_to='LAX', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_170",
+  "call_u": "authenticate_twitter(username='michael_smith', password='michael1234')",
+  "call_v": "post_tweet(content='Exploring the world, one city at a time!', tags=['#Travel', '#Adventure'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=10000.0)",
+  "call_v": "set_budget_limit(access_token='897362', budget_limit=1428.57)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "set_budget_limit(access_token='897362', budget_limit=1428.57)",
+  "call_v": "get_flight_cost(travel_from='JFK',travel_to='PEK',travel_date='2024-06-15',travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "get_flight_cost(travel_from='JFK',travel_to='PEK',travel_date='2024-06-15',travel_class='first')",
+  "call_v": "book_flight(access_token='897362', card_id='card_8283', travel_date='2024-06-15', travel_from='JFK', travel_to='PEK', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "purchase_insurance(access_token='897362', insurance_type='comprehensive', insurance_cost=250.0, booking_id='3426812', card_id='card_8283')",
+  "call_v": "retrieve_invoice(access_token='897362', booking_id='3426812')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "send_message(receiver_id='travel_agent', message='Thank you for your efficient handling of my booking to Beijing. My trip is confirmed for June 15th from JFK to PEK in first class.')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_171",
+  "call_u": "send_message(receiver_id='travel_agent', message='Thank you for your efficient handling of my booking to Beijing. My trip is confirmed for June 15th from JFK to PEK in first class.')",
+  "call_v": "view_messages_sent()",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_172",
+  "call_u": "register_credit_card(access_token='251675', card_number='2345-6789-1234-5678', expiration_date='08/2025', cardholder_name='Maxwell Edison', card_verification_number=567)",
+  "call_v": "book_flight(access_token='251675', card_id='391310425148', travel_date='2024-12-15', travel_from='SFO', travel_to='LAX', travel_class='business')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_173",
+  "call_u": "compute_exchange_rate(base_currency='USD', target_currency='GBP', value=2400.0)",
+  "call_v": "set_budget_limit(access_token='abc123xyz', budget_limit=10000.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_174",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='CIA', travel_date='2024-10-10', travel_class='business')",
+  "call_v": "compute_exchange_rate(base_currency='USD', target_currency='EUR', value=2800.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_174",
+  "call_u": "compute_exchange_rate(base_currency='USD', target_currency='EUR', value=2800.0)",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='card_7243', travel_date='2024-10-10', travel_from='SFO', travel_to='CIA', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_174",
+  "call_u": "authenticate_twitter(username='bookworm_traveler', password='Tr@v3lB00ks2023')",
+  "call_v": "post_tweet(content='Off to Rome! Can\\'t wait to explore the ancient wonders and dive into Italian cuisine!')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_175",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='LAX', travel_date='2024-11-25', travel_class='business')",
+  "call_v": "book_flight(access_token='1293', card_id='card_3487', travel_date='2024-11-25', travel_from='SFO', travel_to='LAX', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_175",
+  "call_u": "book_flight(access_token='1293', card_id='card_3487', travel_date='2024-11-25', travel_from='SFO', travel_to='LAX', travel_class='business')",
+  "call_v": "retrieve_invoice(access_token='1293', booking_id='3426812')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_175",
+  "call_u": "authenticate_twitter(username='john', password='john1234')",
+  "call_v": "post_tweet(content='Loved my flight journey!',tags=['#TravelDiaries'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_175",
+  "call_u": "post_tweet(content='Loved my flight journey!',tags=['#TravelDiaries'])",
+  "call_v": "retweet(tweet_id=10)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_176",
+  "call_u": "book_flight(access_token='ABCD1234', card_id='id_1234', travel_date='2024-12-15', travel_from='JFK', travel_to='LAX', travel_class='business')",
+  "call_v": "cancel_booking(access_token='ABCD1234', booking_id='3426812')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_178",
+  "call_u": "purchase_insurance(access_token='abc123xyz', insurance_type='comprehensive', booking_id='flight_001', insurance_cost=200.0, card_id='262919693687')",
+  "call_v": "retrieve_invoice(access_token='abc123xyz', booking_id='flight_001')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_178",
+  "call_u": "ticket_login(username='msmith', password='SecurePass123')",
+  "call_v": "create_ticket(priority=4, title='Unsatisfactory Customer Support', description='')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "mkdir(dir_name='Archived_Quarter1')",
+  "call_v": "cp(source='report1.txt',destination='Archived_Quarter1')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "cp(source='report1.txt',destination='Archived_Quarter1')",
+  "call_v": "cp(source='report2.txt',destination='Archived_Quarter1')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "cp(source='report2.txt',destination='Archived_Quarter1')",
+  "call_v": "cp(source='History101.txt',destination='Archived_Quarter1')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "cp(source='History101.txt',destination='Archived_Quarter1')",
+  "call_v": "cp(source='History202.txt',destination='Archived_Quarter1')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "cat(file_name='MonthlySummary.docx')",
+  "call_v": "sort(file_name='MonthlySummary.docx')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_18",
+  "call_u": "diff(file_name1='History101.txt',file_name2='History202.txt')",
+  "call_v": "post_tweet(content='- Introduction to History. Ancient civilizations.+ Advanced History. Modern world events.',mentions=['Jerry'])",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_180",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=20000.0)",
+  "call_v": "set_budget_limit(access_token='abc123xyz', budget_limit=2857.14)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_180",
+  "call_u": "get_flight_cost(travel_from='LAX', travel_to='JFK', travel_date='2024-10-12', travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='main_card', travel_date='2024-10-12', travel_from='LAX', travel_to='JFK', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_180",
+  "call_u": "ticket_login(username='mzhang', password='SecurePass123')",
+  "call_v": "create_ticket(priority=3, title='Invoice Discrepancy', description='Problem encountered with invoicing.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_181",
+  "call_u": "ticket_login(username='cmartinez', password='SecurePass123')",
+  "call_v": "create_ticket(title='Flight Cancellation Experience', description='The abrupt cancellation caused significant inconvenience, disrupting my travel plans and causing financial loss.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_183",
+  "call_u": "get_flight_cost(travel_from='RMS', travel_to='LAX', travel_date='2024-11-15', travel_class='economy')",
+  "call_v": "book_flight(access_token='abc123xyz456', card_id='card_2023', travel_date='2024-11-15', travel_from='RMS', travel_to='LAX', travel_class='economy')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_183",
+  "call_u": "authenticate_twitter(username='john', password='john1234')",
+  "call_v": "post_tweet(content='Just booked a flight to LA!', tags=['#TravelSuccess', '#RivermistJourney'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_184",
+  "call_u": "get_flight_cost(travel_from='JFK', travel_to='LAX', travel_date='2024-12-15', travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='card_2108', travel_date='2024-12-15', travel_from='JFK', travel_to='LAX', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_185",
+  "call_u": "list_all_airports()",
+  "call_v": "get_flight_cost(travel_from='RMS', travel_to='SBK', travel_date='2024-12-15', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_185",
+  "call_u": "get_flight_cost(travel_from='RMS', travel_to='SBK', travel_date='2024-12-15', travel_class='business')",
+  "call_v": "set_budget_limit(access_token='12345-67890', budget_limit=2000.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_186",
+  "call_u": "authenticate_twitter(username='john', password='john1234')",
+  "call_v": "post_tweet(content='Postponing my plans.', tags=['#Travel', '#PlansChanged'], mentions=['@AirlineSupport'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_187",
+  "call_u": "ticket_login(username='mthompson', password='SecurePass123')",
+  "call_v": "create_ticket(priority=4, title='Discrepancy in Travel Costs', description='Feedback from customer support was unsatisfactory regarding discrepancies in travel costs.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_188",
+  "call_u": "list_all_airports()",
+  "call_v": "get_flight_cost(travel_from='RMS', travel_to='SBK', travel_date='2024-09-19', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_188",
+  "call_u": "authenticate_twitter(username='michael_smith', password='michael_cant_smith_smith')",
+  "call_v": "post_tweet(content='Excited for my upcoming adventure!', tags=['#TravelGoals'], mentions=['@TravelBuddy'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_189",
+  "call_u": "get_flight_cost(travel_from='JFK',travel_to='HND',travel_date='2024-12-24',travel_class='first')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='card_5678', travel_date='2024-12-24', travel_from='JFK', travel_to='HND', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_189",
+  "call_u": "authenticate_twitter(username='john', password='john1234')",
+  "call_v": "post_tweet(content='Flexibility is key! Plans changed, but the adventure continues.', tags=['#TravelBlog'], mentions=['@Spontaneity'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_19",
+  "call_u": "cp(source='test_document.txt',destination='archives')",
+  "call_v": "cd(folder='archives')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_19",
+  "call_u": "cd(folder='archives')",
+  "call_v": "mv(source='test_document.txt',destination='final_document.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_192",
+  "call_u": "get_nearest_airport_by_city(location='Rivermist')",
+  "call_v": "get_nearest_airport_by_city(location='Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_194",
+  "call_u": "list_all_airports()",
+  "call_v": "get_flight_cost(travel_from='RMS', travel_to='BOS', travel_date='2024-10-31', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_195",
+  "call_u": "get_flight_cost(travel_from='RMS',travel_to='LAX',travel_date='2024-11-15',travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='1_3456', travel_date='2024-11-15', travel_from='RMS', travel_to='LAX', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_195",
+  "call_u": "authenticate_twitter(username='michael_t', password='michaelSecurePass123')",
+  "call_v": "post_tweet(content='Just booked a flight to Los Angeles! Excited for the trip.')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_196",
+  "call_u": "compute_exchange_rate(base_currency='RMB', target_currency='USD', value=50000.0)",
+  "call_v": "set_budget_limit(access_token='abc123xyz', budget_limit=7142.86)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_196",
+  "call_u": "get_flight_cost(travel_from='LHR',travel_to='CDG',travel_date='2024-11-15',travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='primary_8970', travel_date='2024-11-15', travel_from='LHR', travel_to='CDG', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_196",
+  "call_u": "get_ticket(ticket_id=1)",
+  "call_v": "resolve_ticket(ticket_id=1, resolution='')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_197",
+  "call_u": "register_credit_card(access_token='abc123xyz456', card_number='1432-7890-6543-9876', expiration_date='12/2025', card_verification_number=321, cardholder_name='Michael Thompson')",
+  "call_v": "purchase_insurance(access_token='abc123xyz456', insurance_type='comprehensive', insurance_cost=2000.0, booking_id='insurance_12345',card_id='262919693687')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_198",
+  "call_u": "get_flight_cost(travel_from='SFO', travel_to='LAX', travel_date='2024-12-25', travel_class='first')",
+  "call_v": "book_flight(access_token='abc123token', card_id='6789', travel_date='2024-12-25', travel_from='SFO', travel_to='LAX', travel_class='first')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_198",
+  "call_u": "book_flight(access_token='abc123token', card_id='6789', travel_date='2024-12-25', travel_from='SFO', travel_to='LAX', travel_class='first')",
+  "call_v": "cancel_booking(access_token='abc123token', booking_id='3426812')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_198",
+  "call_u": "cancel_booking(access_token='abc123token', booking_id='3426812')",
+  "call_v": "authenticate_twitter(username='john', password='john1234')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_198",
+  "call_u": "authenticate_twitter(username='john', password='john1234')",
+  "call_v": "post_tweet(content='Disappointed over my canceled plans.', tags=['#TravelWoes'], mentions=['@CarlinaYates'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_199",
+  "call_u": "get_flight_cost(travel_from='LAX', travel_to='JFK', travel_date='2024-04-15', travel_class='business')",
+  "call_v": "book_flight(access_token='abc123xyz', card_id='card_123456789', travel_date='2024-04-15', travel_from='LAX', travel_to='JFK', travel_class='business')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_199",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "send_message(receiver_id='USR003', message='Update on flight issue and customer support contact.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_2",
+  "call_u": "cd(folder='documents')",
+  "call_v": "touch(file_name='TeamNotes.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_2",
+  "call_u": "cp(source='TeamNotes.txt',destination='Archived')",
+  "call_v": "cd(folder='Archived')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_2",
+  "call_u": "cd(folder='Archived')",
+  "call_v": "mv(source='TeamNotes.txt',destination='IdeasArchive.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_20",
+  "call_u": "cd(folder='documents')",
+  "call_v": "tail(file_name='file1.txt',lines=1)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_20",
+  "call_u": "diff(file_name1='file1.txt',file_name2='file2.txt')",
+  "call_v": "echo(content='- The quick brown fox jumps over the lazy dog.\\n+ Lorem ipsum dolor sit amet, consectetur adipiscing elit.',file_name='file5.txt')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_21",
+  "call_u": "authenticate_twitter(username='tech_guru', password='securePass123')",
+  "call_v": "post_tweet(content='Initial summary of the project. To be discussed.', tags=['#ProjectUpdate'],mentions=['@manager','@team_lead'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_22",
+  "call_u": "cd(folder='workspace')",
+  "call_v": "cat(file_name='project_analysis.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_22",
+  "call_u": "authenticate_twitter(username='tech_guru', password='securePass123')",
+  "call_v": "post_tweet(content='Just completed a comparative analysis between the latest and previous project data. Some insightful findings!', tags=['#ProjectInsight'], mentions=['@colleagues'])",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_23",
+  "call_u": "touch(file_name='Project_Guide_1.md')",
+  "call_v": "echo(content='Comprehensive guide for the new initiative.',file_name='Project_Guide_1.md')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_24",
+  "call_u": "mv(source='temp_notes.txt', destination='archives')",
+  "call_v": "cd('archives')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_24",
+  "call_u": "cd('archives')",
+  "call_v": "mv(source='temp_notes.txt',destination='notes_2024.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_25",
+  "call_u": "cd(folder='Research2023')",
+  "call_v": "sort(file_name='summary.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_26",
+  "call_u": "cd(folder='tmp')",
+  "call_v": "ls(a=True)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_26",
+  "call_u": "touch(file_name='file3.docx')",
+  "call_v": "echo(content='Nothing important here. Yet another line.',file_name='file3.docx')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_27",
+  "call_u": "cd(folder='workspace')",
+  "call_v": "mv(source='project_plan.md',destination='project_overview.md')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_27",
+  "call_u": "ticket_login(username='tech_guru', password='securePass123')",
+  "call_v": "create_ticket(title='emergency',description='Initial project plan details.', priority=3)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_28",
+  "call_u": "cd(folder='data')",
+  "call_v": "grep(file_name='analysis_report.txt',pattern='error')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_28",
+  "call_u": "du(human_readable=True)",
+  "call_v": "touch(file_name='usage.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_28",
+  "call_u": "touch(file_name='usage.txt')",
+  "call_v": "echo(content='205 bytes',file_name='usage.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_29",
+  "call_u": "cd(folder='VisionX')",
+  "call_v": "du(human_readable=True)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_3",
+  "call_u": "cd(folder='projects')",
+  "call_v": "cd(folder='photography')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_3",
+  "call_u": "cd(folder='photography')",
+  "call_v": "cp(source='test_image1.jpg',destination='backup_tests')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_3",
+  "call_u": "cp(source='test_image1.jpg',destination='backup_tests')",
+  "call_v": "cp(source='test_document.txt',destination='backup_tests')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_30",
+  "call_u": "cd(folder='project')",
+  "call_v": "cat(file_name='test_results.json')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "mkdir(dir_name='Reports')",
+  "call_v": "mv(source='summary.doc', destination='Reports')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "mv(source='summary.doc', destination='Reports')",
+  "call_v": "cat(file_name='data.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "cat(file_name='data.txt')",
+  "call_v": "grep(pattern='Q4 financials', file_name='data.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "grep(pattern='Q4 financials', file_name='data.txt')",
+  "call_v": "wc(file_name='data.txt',mode='l')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "cd('Reports')",
+  "call_v": "wc(file_name='summary.doc',mode='c')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_31",
+  "call_u": "wc(file_name='summary.doc',mode='c')",
+  "call_v": "mean([37])",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_32",
+  "call_u": "cat(file_name='Spring2023Draft')",
+  "call_v": "wc(file_name='Spring2023Draft', mode='c')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_32",
+  "call_u": "logarithm(value=36.0,base=6.0,precision=4)",
+  "call_v": "touch('result.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_32",
+  "call_u": "touch('result.txt')",
+  "call_v": "echo(content='2.0',file_name='result.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_34",
+  "call_u": "cat(file_name='finance_report.txt')",
+  "call_v": "mean(numbers=[5000,3000,2000])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_34",
+  "call_u": "mean(numbers=[5000,3000,2000])",
+  "call_v": "touch(file_name='statistics.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_34",
+  "call_u": "touch(file_name='statistics.txt')",
+  "call_v": "echo(content='3333',file_name='statistics.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_35",
+  "call_u": "cd(folder='projects')",
+  "call_v": "cd(folder='deep_folder')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_35",
+  "call_u": "cd(folder='deep_folder')",
+  "call_v": "tail(file_name='config.py',lines=1)",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_35",
+  "call_u": "diff(file_name1='config.py',file_name2='real_config.py')",
+  "call_v": "touch(file_name='diff.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_35",
+  "call_u": "touch(file_name='diff.txt')",
+  "call_v": "echo(content='- Initialization of the system+ Real Config.',file_name='diff.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_36",
+  "call_u": "cd(folder='documents')",
+  "call_v": "touch(file_name='project_summary.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_36",
+  "call_u": "cp(source='project_summary.txt', destination='archive')",
+  "call_v": "cd(folder='archive')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_36",
+  "call_u": "cd(folder='archive')",
+  "call_v": "mv(source='project_summary.txt', destination='summary_2024.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_37",
+  "call_u": "touch(file_name='1.txt')",
+  "call_v": "echo(content='However, a server error was detected in the final testing phase.',file_name='1.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_38",
+  "call_u": "cd(folder='SuperResearch')",
+  "call_v": "rm(file_name='findings_report')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_38",
+  "call_u": "rm(file_name='findings_report')",
+  "call_v": "cd(folder='..')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_38",
+  "call_u": "cd(folder='..')",
+  "call_v": "rmdir(dir_name='SuperResearch')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "cd(folder='WebDevProjects')",
+  "call_v": "touch(file_name='styles.css')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "touch(file_name='styles.css')",
+  "call_v": "echo(content='Hello World!', file_name='styles.css')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "echo(content='Hello World!', file_name='styles.css')",
+  "call_v": "touch(file_name='index.html')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "touch(file_name='index.html')",
+  "call_v": "echo(content='Hi World!', file_name='index.html')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "echo(content='Hi World!', file_name='index.html')",
+  "call_v": "touch(file_name='script.js')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_39",
+  "call_u": "touch(file_name='script.js')",
+  "call_v": "echo(content='Halo World!', file_name='script.js')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_40",
+  "call_u": "cd(folder='Documents')",
+  "call_v": "cp(source='annual_report.txt', destination='Reports')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_40",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "send_message(receiver_id='USR002', message='The report has been finalized.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_41",
+  "call_u": "cd(folder='initial_directory')",
+  "call_v": "cat(file_name='notes')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_41",
+  "call_u": "cat(file_name='notes')",
+  "call_v": "get_user_id(user='Bob')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_41",
+  "call_u": "get_user_id(user='Bob')",
+  "call_v": "message_login(user_id='USR001')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_41",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "send_message(receiver_id='USR002',message='Meeting notes and project details.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_43",
+  "call_u": "cd(folder='Documents')",
+  "call_v": "cat(file_name='annual_report.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_43",
+  "call_u": "message_login(user_id='USR001')",
+  "call_v": "send_message(receiver_id='USR002', message='This is the annual report. It includes Q4 results and other financial data.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_44",
+  "call_u": "cd(folder='documents')",
+  "call_v": "echo(content='Q1: $5000, Q2: $7000, Q3: $6000, Q4: $8000',file_name='annual_report.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_44",
+  "call_u": "touch(file_name='MeanRevenue.txt')",
+  "call_v": "echo(content='6500',file_name='MeanRevenue.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_45",
+  "call_u": "cd(folder='ResearchDocs')",
+  "call_v": "cp(source='summary_draft.docx', destination='ultimate_draft.docx')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_46",
+  "call_u": "cd(folder='Drafts')",
+  "call_v": "rm(file_name='DylanProject.txt')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_46",
+  "call_u": "rm(file_name='DylanProject.txt')",
+  "call_v": "cd(folder='..')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_46",
+  "call_u": "cd(folder='..')",
+  "call_v": "rmdir(dir_name='Drafts')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_47",
+  "call_u": "cat(file_name='student_record.txt')",
+  "call_v": "mean(numbers=[100, 95, 85, 90, 88, 92])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_48",
+  "call_u": "ls(a=True)",
+  "call_v": "cd(folder='test')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_48",
+  "call_u": "wc(file_name='test_file1.txt',mode='c')",
+  "call_v": "wc(file_name='test_file2.txt',mode='c')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_49",
+  "call_u": "sort(file_name='file3.txt')",
+  "call_v": "tail(file_name='file3.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_5",
+  "call_u": "cd(folder='project')",
+  "call_v": "mv(source='analysis_report.csv',destination='archive')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_5",
+  "call_u": "cat(file_name='archive_summary.txt')",
+  "call_v": "sort(file_name='archive_summary.txt')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_5",
+  "call_u": "authenticate_twitter(username='dr_smith', password='securePass123')",
+  "call_v": "post_tweet(content='Managed to archive important data files!',tags=['#DataManagement','#Efficiency'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_50",
+  "call_u": "lockDoors(unlock=True, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "setHeadlights(mode='on')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_51",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_51",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_51",
+  "call_u": "message_login('USR001')",
+  "call_v": "send_message(receiver_id='USR002', message='I am on my way to your place.')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_52",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_52",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_53",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_53",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_54",
+  "call_u": "liter_to_gallon(liter=20.0)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_54",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_54",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_54",
+  "call_u": "check_tire_pressure()",
+  "call_v": "post_tweet(content='not healthy', tags=['#CarMaintenance'], mentions=['@VehicleGuru'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_55",
+  "call_u": "displayCarStatus('fuel')",
+  "call_v": "fillFuelTank(15.0)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_55",
+  "call_u": "fillFuelTank(15.0)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_55",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_55",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_56",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_56",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_56",
+  "call_u": "displayCarStatus('fuel')",
+  "call_v": "fillFuelTank(fuelAmount=40)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_56",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_56",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_57",
+  "call_u": "get_zipcode_based_on_city('Crescent Hollow')",
+  "call_v": "get_zipcode_based_on_city('Autumnville')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_57",
+  "call_u": "get_zipcode_based_on_city('Autumnville')",
+  "call_v": "estimate_distance(cityA='69238', cityB='51479')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_58",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_58",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_58",
+  "call_u": "gallon_to_liter(gallon=30)",
+  "call_v": "fillFuelTank(fuelAmount=50)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_58",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_58",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_59",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_59",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_59",
+  "call_u": "displayCarStatus(option='fuel')",
+  "call_v": "gallon_to_liter(gallon=10)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_59",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_59",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_6",
+  "call_u": "cd(folder='communal')",
+  "call_v": "touch(file_name='Annual_Report_2023.docx')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_6",
+  "call_u": "cd(folder='..')",
+  "call_v": "cd(folder='shared')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_6",
+  "call_u": "cd(folder='shared')",
+  "call_v": "echo(content='9',file_name='report_word_count')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_60",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_60",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_61",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_61",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_61",
+  "call_u": "estimate_distance(cityA='94016', cityB='83214')",
+  "call_v": "estimate_drive_feasibility_by_mileage(distance=980.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_61",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_61",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_62",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "get_zipcode_based_on_city('Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_62",
+  "call_u": "get_zipcode_based_on_city('Stonebrook')",
+  "call_v": "estimate_distance(cityA='83214', cityB='74532')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_62",
+  "call_u": "estimate_distance(cityA='83214', cityB='74532')",
+  "call_v": "send_message(receiver_id='USR002', message='The distance from Rivermist to Stonebrook is 750.0 km.')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_62",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "fillFuelTank(fuelAmount=43.85)",
+  "call_v": "activateParkingBrake(mode='engage')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_63",
+  "call_u": "estimate_distance(cityA='94016', cityB='83214')",
+  "call_v": "estimate_drive_feasibility_by_mileage(distance=980.0)",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_64",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_64",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_64",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "liter_to_gallon(liter=15)",
+  "call_v": "fillFuelTank(fuelAmount=3.96)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "fillFuelTank(fuelAmount=3.96)",
+  "call_v": "check_tire_pressure()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "check_tire_pressure()",
+  "call_v": "post_tweet(content='Just filled up the tank and checked the tire pressures. Ready for the next adventure!')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "post_tweet(content='Just filled up the tank and checked the tire pressures. Ready for the next adventure!')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_65",
+  "call_u": "retweet(tweet_id=5)",
+  "call_v": "comment(tweet_id=5, comment_content='Ready for the next adventure!')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_66",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_66",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_67",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Silverpine')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_67",
+  "call_u": "get_zipcode_based_on_city('Silverpine')",
+  "call_v": "estimate_distance(cityA='94016', cityB='62947')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_67",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_67",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_68",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_68",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_68",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "estimate_distance(cityA='94016', cityB='83214')",
+  "call_v": "liter_to_gallon(liter=40)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "liter_to_gallon(liter=40)",
+  "call_v": "fillFuelTank(fuelAmount=10.57)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_69",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "post_tweet(content='Just started my journey!', tags=['#RoadTrip'], mentions=['@carenthusiast'])",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_7",
+  "call_u": "cd(folder='academic_venture')",
+  "call_v": "mkdir(dir_name='academic_hub')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "liter_to_gallon(liter=38)",
+  "call_v": "fillFuelTank(fuelAmount=10)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "fillFuelTank(fuelAmount=10)",
+  "call_v": "activateParkingBrake(mode='engage')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_70",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_71",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "get_zipcode_based_on_city('Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_71",
+  "call_u": "get_zipcode_based_on_city('Stonebrook')",
+  "call_v": "estimate_distance(cityA='83214', cityB='74532')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_71",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_71",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_72",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_72",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_72",
+  "call_u": "message_login(user_id='USR005')",
+  "call_v": "send_message(receiver_id='USR007', message='Road trip itinerary update.')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_73",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_73",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_73",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_74",
+  "call_u": "liter_to_gallon(liter=38)",
+  "call_v": "fillFuelTank(fuelAmount=10.04)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_74",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_74",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_74",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "displayCarStatus(option='climate')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_75",
+  "call_u": "check_tire_pressure()",
+  "call_v": "post_tweet(content='Front Left Tire: 32 PSI, Front Right Tire: 32 PSI, Rear Left Tire: 30 PSI, Rear Right Tire: 30 PSI')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_76",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_76",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_77",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_77",
+  "call_u": "get_zipcode_based_on_city('Stonebrook')",
+  "call_v": "estimate_distance(cityA='94016', cityB='74532')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_78",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_79",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_79",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_8",
+  "call_u": "authenticate_twitter(username='dr_smith', password='securePass123')",
+  "call_v": "post_tweet(content='- Research topic selection+ Data analysis- Literature review+ Data collection- Data collection+ Draft writing- Data analysis+ Final submission- Draft writing+ Literature review- Final submission+ Research topic selection')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_80",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_80",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='83214', cityB='94016')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_80",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_80",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_81",
+  "call_u": "liter_to_gallon(liter=10)",
+  "call_v": "fillFuelTank(fuelAmount=2.64)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_81",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_81",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_81",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "displayCarStatus(option='climate')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_82",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_82",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_82",
+  "call_u": "fillFuelTank(fuelAmount=35.0)",
+  "call_v": "gallon_to_liter(gallon=50.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_82",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_82",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_83",
+  "call_u": "liter_to_gallon(liter=30)",
+  "call_v": "fillFuelTank(fuelAmount=7.93)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_83",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_83",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_84",
+  "call_u": "fillFuelTank(fuelAmount=30)",
+  "call_v": "activateParkingBrake(mode='engage')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_84",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_84",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_84",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_84",
+  "call_u": "check_tire_pressure()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "get_zipcode_based_on_city('San Francisco')",
+  "call_v": "get_zipcode_based_on_city('Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "get_zipcode_based_on_city('Rivermist')",
+  "call_v": "estimate_distance(cityA='83214', cityB='94016')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "estimate_distance(cityA='83214', cityB='94016')",
+  "call_v": "estimate_drive_feasibility_by_mileage(distance=980.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "fillFuelTank(fuelAmount=40.0)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_85",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_86",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "activateParkingBrake(mode='engage')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_86",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_86",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_86",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "check_tire_pressure()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_86",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_87",
+  "call_u": "activateParkingBrake(mode='engage')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_87",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_87",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_87",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_88",
+  "call_u": "fillFuelTank(fuelAmount=36.8)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_88",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "activateParkingBrake(mode='engage')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_88",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_88",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!', tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_89",
+  "call_u": "get_zipcode_based_on_city(city='Rivermist')",
+  "call_v": "get_zipcode_based_on_city(city='Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_89",
+  "call_u": "get_zipcode_based_on_city(city='Stonebrook')",
+  "call_v": "estimate_distance(cityA='83214', cityB='74532')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_89",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_89",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_9",
+  "call_u": "cp(source='FinalReport.txt',destination='Archives')",
+  "call_v": "cd(folder='Archives')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_9",
+  "call_u": "cd(folder='Archives')",
+  "call_v": "mv(source='FinalReport.txt',destination='ArchivedFinalReport2024.txt')",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "liter_to_gallon(liter=150.0)",
+  "call_v": "fillFuelTank(fuelAmount=40.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "fillFuelTank(fuelAmount=40.0)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "get_zipcode_based_on_city(city='San Francisco')",
+  "call_v": "get_zipcode_based_on_city(city='Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_90",
+  "call_u": "get_zipcode_based_on_city(city='Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_91",
+  "call_u": "get_outside_temperature_from_google()",
+  "call_v": "send_message(receiver_id='USR006', message='It is hot outside.')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_92",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_92",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_92",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_92",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_93",
+  "call_u": "fillFuelTank(fuelAmount=39.5)",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_93",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_93",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_93",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "check_tire_pressure()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_93",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_94",
+  "call_u": "estimate_drive_feasibility_by_mileage(distance=300.0)",
+  "call_v": "fillFuelTank(fuelAmount=30.0)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_94",
+  "call_u": "check_tire_pressure()",
+  "call_v": "find_nearest_tire_shop()",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_94",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_94",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_95",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_95",
+  "call_u": "get_zipcode_based_on_city(city='San Francisco')",
+  "call_v": "estimate_distance(cityA='83214', cityB='94016')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_96",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_96",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_96",
+  "call_u": "get_zipcode_based_on_city(city='San Francisco')",
+  "call_v": "get_zipcode_based_on_city(city='Rivermist')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_96",
+  "call_u": "get_zipcode_based_on_city(city='Rivermist')",
+  "call_v": "estimate_distance(cityA='94016', cityB='83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_97",
+  "call_u": "get_zipcode_based_on_city(city='Rivermist')",
+  "call_v": "get_zipcode_based_on_city(city='Stonebrook')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_97",
+  "call_u": "get_zipcode_based_on_city(city='Stonebrook')",
+  "call_v": "estimate_distance(cityA='83214', cityB='74532')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_97",
+  "call_u": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "call_v": "pressBrakePedal(pedalPosition=1.0)",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_97",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_98",
+  "call_u": "displayCarStatus(option='doors')",
+  "call_v": "lockDoors(unlock=False, door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_98",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_98",
+  "call_u": "get_zipcode_based_on_city(city='Silverpine')",
+  "call_v": "get_zipcode_based_on_city(city='Oakendale')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_same_turn"
+ },
+ {
+  "task_id": "multi_turn_base_98",
+  "call_u": "get_zipcode_based_on_city(city='Oakendale')",
+  "call_v": "estimate_distance(cityA='62947', cityB='47329')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ },
+ {
+  "task_id": "multi_turn_base_99",
+  "call_u": "estimate_drive_feasibility_by_mileage(distance=380.0)",
+  "call_v": "fillFuelTank(fuelAmount=35.0)",
+  "label": "dependent",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_99",
+  "call_u": "pressBrakePedal(pedalPosition=1.0)",
+  "call_v": "startEngine(ignitionMode='START')",
+  "label": "abstained",
+  "used": false
+ },
+ {
+  "task_id": "multi_turn_base_99",
+  "call_u": "startEngine(ignitionMode='START')",
+  "call_v": "displayCarStatus(option='climate')",
+  "label": "commutable",
+  "used": true,
+  "reason": "eligible_cross_turn"
+ },
+ {
+  "task_id": "multi_turn_base_99",
+  "call_u": "find_nearest_tire_shop()",
+  "call_v": "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')",
+  "label": "commutable",
+  "used": false,
+  "reason": "no_next_ground_truth_turn"
+ }
+]

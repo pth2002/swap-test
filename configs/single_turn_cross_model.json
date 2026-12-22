@@ -1,0 +1,71 @@
+{
+  "pairs": "data/single_turn_pairs.json",
+  "bfcl": {
+    "repository": "https://github.com/ShishirPatil/gorilla",
+    "tag": "v1.3",
+    "commit": "ea13468e4423454d0c213704fb87cf7cb3990433",
+    "data_root": "data/bfcl",
+    "categories": {
+      "parallel": {
+        "prompt_file": "BFCL_v3_parallel.json",
+        "prompt_sha256": "79edd402e64642bd4d512b00a282ff9f964901882fd6d039bb0b709196c43dd3",
+        "answer_file": "possible_answer/BFCL_v3_parallel.json",
+        "answer_sha256": "afefc21429bb66ba517723f290aa9ca7848a2c1d278b43ce09f62c9c1957118f"
+      },
+      "parallel_multiple": {
+        "prompt_file": "BFCL_v3_parallel_multiple.json",
+        "prompt_sha256": "a979e3d4dc5758ebf9bfbf0814610089a9b5a12d035e1193985ab5ddaddc49c4",
+        "answer_file": "possible_answer/BFCL_v3_parallel_multiple.json",
+        "answer_sha256": "58d97843f84a574503dd8f811937cc0818d0353ea75fc57ba33b8beaa1839b37"
+      }
+    }
+  },
+  "models": {
+    "toolace2_8b": {
+      "repo_id": "Team-ACE/ToolACE-2-Llama-3.1-8B",
+      "revision": "06c43a399fa3a3e3d553d4f5b58f5f082a5b7cb8",
+      "adapter": "native_toolace2"
+    },
+    "watt_tool_8b": {
+      "repo_id": "watt-ai/watt-tool-8B",
+      "revision": "e966e34a21f2cb17a6c3e8bc2209a2faed9268fb",
+      "adapter": "bfcl_llama_prompt"
+    },
+    "functionary_small_v31": {
+      "repo_id": "meetkai/functionary-small-v3.1",
+      "revision": "8e43bc1d2e259b91799e704c410a95b8ca458121",
+      "adapter": "native_functionary",
+      "trust_remote_code": true,
+      "remote_code_files_sha256": {
+        "modeling_functionary.py": "528a80b057a0044124541c9aff7d6ba048fd0f9d5cc867d8303bcd04bad9bf6f"
+      }
+    },
+    "granite31_8b": {
+      "repo_id": "ibm-granite/granite-3.1-8b-instruct",
+      "revision": "4009206d5fc95d2e65a7b7633e159d6e97e25d35",
+      "adapter": "bfcl_granite3_fc"
+    },
+    "ministral_8b_2410": {
+      "repo_id": "mistralai/Ministral-8B-Instruct-2410",
+      "revision": "2f494a194c5b980dfb9772cb92d26cbb671fce5a",
+      "adapter": "native_mistral_fc"
+    }
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_use_double_quant": true
+  },
+  "unswapped_tasks": {
+    "format_accuracy_min": 0.9,
+    "task_accuracy_min": 0.5,
+    "max_new_tokens": 512,
+    "batch_size": 4
+  },
+  "swap_test": {
+    "max_new_tokens": 256,
+    "batch_size": 4,
+    "pair_batch_size_first_token": 2
+  }
+}

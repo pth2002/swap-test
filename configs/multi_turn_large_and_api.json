@@ -1,0 +1,149 @@
+{
+  "inputs": {
+    "multi_turn_pairs": "data/multi_turn_pairs.json",
+    "multi_turn_prompt": "data/bfcl/BFCL_v3_multi_turn_base.json",
+    "multi_turn_answer": "data/bfcl/possible_answer/BFCL_v3_multi_turn_base.json",
+    "function_doc_root": "data/bfcl/multi_turn_func_doc"
+  },
+  "models": {
+    "qwen3_32b": {
+      "repo_id": "Qwen/Qwen3-32B",
+      "revision": null,
+      "source": "ModelScope, master",
+      "adapter": "qwen3_nothink"
+    },
+    "claude_sonnet_5_5": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 24,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "prompt_cache": "anthropic",
+      "reasoning": {
+        "effort": "low"
+      }
+    },
+    "gpt_6_1_sol": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 16,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "openai/gpt-6.1-sol",
+      "reasoning": {
+        "effort": "low"
+      }
+    },
+    "deepseek_v4_flash": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 768,
+      "concurrency": 8,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "deepseek/deepseek-v4-flash"
+    },
+    "claude_sonnet_5_5_high_effort": {
+      "adapter": "api_openai",
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "concurrency": 24,
+      "timeout_s": 180,
+      "max_attempts": 6,
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "prompt_cache": "anthropic",
+      "reasoning": {
+        "effort": "high"
+      }
+    }
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "bnb_4bit_use_double_quant": true
+  },
+  "units": {
+    "certified_qwen3_32b": {
+      "experiment": "certified",
+      "model": "qwen3_32b",
+      "quant": "nf4",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ],
+      "generation": {
+        "batch_size": 4
+      }
+    },
+    "certified_claude_sonnet_5_5": {
+      "experiment": "certified",
+      "model": "claude_sonnet_5_5",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_gpt_6_1_sol": {
+      "experiment": "certified",
+      "model": "gpt_6_1_sol",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_deepseek_v4_flash": {
+      "experiment": "certified",
+      "model": "deepseek_v4_flash",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "certified_claude_sonnet_5_5_high_effort": {
+      "experiment": "certified",
+      "model": "claude_sonnet_5_5_high_effort",
+      "sides": [
+        "uv",
+        "vu",
+        "uv_rep"
+      ]
+    },
+    "own_calls_qwen3_32b": {
+      "experiment": "own_calls",
+      "model": "qwen3_32b",
+      "quant": "nf4",
+      "generation": {
+        "batch_size": 4
+      }
+    },
+    "own_calls_claude_sonnet_5_5": {
+      "experiment": "own_calls",
+      "model": "claude_sonnet_5_5"
+    },
+    "own_calls_gpt_6_1_sol": {
+      "experiment": "own_calls",
+      "model": "gpt_6_1_sol"
+    },
+    "own_calls_deepseek_v4_flash": {
+      "experiment": "own_calls",
+      "model": "deepseek_v4_flash"
+    }
+  },
+  "generation": {
+    "decoding": "greedy",
+    "max_new_tokens": 256,
+    "batch_size": 8
+  },
+  "rollout": {
+    "max_steps": 10,
+    "max_consecutive_error_steps": 2
+  }
+}

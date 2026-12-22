@@ -1,0 +1,20 @@
+{
+ "model": "xlam2_8b",
+ "repo_id": "Salesforce/Llama-xLAM-2-8b-fc-r",
+ "revision": "a0efe39a575ef33d1d233cb2e799ae053b636c0e",
+ "adapter": "salesforce_llama",
+ "quantization": {
+  "bnb_4bit_compute_dtype": "bfloat16",
+  "bnb_4bit_quant_type": "nf4",
+  "bnb_4bit_use_double_quant": true,
+  "load_in_4bit": true
+ },
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "generation_unswapped_tasks": {
+  "decoding": "greedy",
+  "max_new_tokens": 512
+ }
+}

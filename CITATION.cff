@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Swap tests for tool-calling agents"
+type: software
+repository-code: "https://github.com/pth2002/swap-test"
+authors:
+  - family-names: Pan
+    given-names: Taiheng
+    affiliation: "The University of Melbourne"
+preferred-citation:
+  type: conference-paper
+  title: "Same State, Different Decision: Order Sensitivity in Tool-Calling LLM Agents"
+  authors:
+    - family-names: Pan
+      given-names: Taiheng
+  collection-title: "Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"
+  year: 2027

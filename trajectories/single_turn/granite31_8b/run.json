@@ -1,0 +1,20 @@
+{
+ "model": "granite31_8b",
+ "repo_id": "ibm-granite/granite-3.1-8b-instruct",
+ "revision": "4009206d5fc95d2e65a7b7633e159d6e97e25d35",
+ "adapter": "bfcl_granite3_fc",
+ "quantization": {
+  "bnb_4bit_compute_dtype": "bfloat16",
+  "bnb_4bit_quant_type": "nf4",
+  "bnb_4bit_use_double_quant": true,
+  "load_in_4bit": true
+ },
+ "generation": {
+  "decoding": "greedy",
+  "max_new_tokens": 256
+ },
+ "generation_unswapped_tasks": {
+  "decoding": "greedy",
+  "max_new_tokens": 512
+ }
+}

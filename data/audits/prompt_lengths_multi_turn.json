@@ -1,0 +1,2351 @@
+{
+ "description": "Prompt token counts of both histories for all 233 multi-turn pairs.",
+ "models": {
+  "hammer21_7b": {
+   "repo_id": "MadeAgents/Hammer2.1-7b",
+   "revision": "c5692ee193b806c1aadeaf68c4aec3de503fac30",
+   "pairs": 233,
+   "equal": 233,
+   "rows": [
+    {
+     "pair_id": "multi_turn_base_10:7:8",
+     "uv_tokens": 3098,
+     "vu_tokens": 3098
+    },
+    {
+     "pair_id": "multi_turn_base_101:0:1",
+     "uv_tokens": 2988,
+     "vu_tokens": 2988
+    },
+    {
+     "pair_id": "multi_turn_base_102:0:1",
+     "uv_tokens": 3218,
+     "vu_tokens": 3218
+    },
+    {
+     "pair_id": "multi_turn_base_103:2:3",
+     "uv_tokens": 3158,
+     "vu_tokens": 3158
+    },
+    {
+     "pair_id": "multi_turn_base_105:1:2",
+     "uv_tokens": 2365,
+     "vu_tokens": 2365
+    },
+    {
+     "pair_id": "multi_turn_base_106:0:1",
+     "uv_tokens": 3309,
+     "vu_tokens": 3309
+    },
+    {
+     "pair_id": "multi_turn_base_108:1:2",
+     "uv_tokens": 3160,
+     "vu_tokens": 3160
+    },
+    {
+     "pair_id": "multi_turn_base_110:1:2",
+     "uv_tokens": 3400,
+     "vu_tokens": 3400
+    },
+    {
+     "pair_id": "multi_turn_base_113:1:2",
+     "uv_tokens": 3057,
+     "vu_tokens": 3057
+    },
+    {
+     "pair_id": "multi_turn_base_115:0:1",
+     "uv_tokens": 2266,
+     "vu_tokens": 2266
+    },
+    {
+     "pair_id": "multi_turn_base_118:2:3",
+     "uv_tokens": 2537,
+     "vu_tokens": 2537
+    },
+    {
+     "pair_id": "multi_turn_base_120:0:1",
+     "uv_tokens": 2263,
+     "vu_tokens": 2263
+    },
+    {
+     "pair_id": "multi_turn_base_120:2:3",
+     "uv_tokens": 2452,
+     "vu_tokens": 2452
+    },
+    {
+     "pair_id": "multi_turn_base_121:1:2",
+     "uv_tokens": 2455,
+     "vu_tokens": 2455
+    },
+    {
+     "pair_id": "multi_turn_base_122:0:1",
+     "uv_tokens": 2311,
+     "vu_tokens": 2311
+    },
+    {
+     "pair_id": "multi_turn_base_123:0:1",
+     "uv_tokens": 2340,
+     "vu_tokens": 2340
+    },
+    {
+     "pair_id": "multi_turn_base_123:1:2",
+     "uv_tokens": 2452,
+     "vu_tokens": 2452
+    },
+    {
+     "pair_id": "multi_turn_base_124:0:1",
+     "uv_tokens": 3868,
+     "vu_tokens": 3868
+    },
+    {
+     "pair_id": "multi_turn_base_124:2:3",
+     "uv_tokens": 4091,
+     "vu_tokens": 4091
+    },
+    {
+     "pair_id": "multi_turn_base_125:1:2",
+     "uv_tokens": 3388,
+     "vu_tokens": 3388
+    },
+    {
+     "pair_id": "multi_turn_base_126:1:2",
+     "uv_tokens": 2478,
+     "vu_tokens": 2478
+    },
+    {
+     "pair_id": "multi_turn_base_127:2:3",
+     "uv_tokens": 2498,
+     "vu_tokens": 2498
+    },
+    {
+     "pair_id": "multi_turn_base_128:0:1",
+     "uv_tokens": 2318,
+     "vu_tokens": 2318
+    },
+    {
+     "pair_id": "multi_turn_base_128:2:3",
+     "uv_tokens": 2519,
+     "vu_tokens": 2519
+    },
+    {
+     "pair_id": "multi_turn_base_129:0:1",
+     "uv_tokens": 3229,
+     "vu_tokens": 3229
+    },
+    {
+     "pair_id": "multi_turn_base_129:2:3",
+     "uv_tokens": 3435,
+     "vu_tokens": 3435
+    },
+    {
+     "pair_id": "multi_turn_base_130:0:1",
+     "uv_tokens": 2314,
+     "vu_tokens": 2314
+    },
+    {
+     "pair_id": "multi_turn_base_132:0:1",
+     "uv_tokens": 2279,
+     "vu_tokens": 2279
+    },
+    {
+     "pair_id": "multi_turn_base_132:2:3",
+     "uv_tokens": 2426,
+     "vu_tokens": 2426
+    },
+    {
+     "pair_id": "multi_turn_base_134:0:1",
+     "uv_tokens": 3901,
+     "vu_tokens": 3901
+    },
+    {
+     "pair_id": "multi_turn_base_135:0:1",
+     "uv_tokens": 2264,
+     "vu_tokens": 2264
+    },
+    {
+     "pair_id": "multi_turn_base_135:2:3",
+     "uv_tokens": 2428,
+     "vu_tokens": 2428
+    },
+    {
+     "pair_id": "multi_turn_base_136:0:1",
+     "uv_tokens": 3871,
+     "vu_tokens": 3871
+    },
+    {
+     "pair_id": "multi_turn_base_14:4:5",
+     "uv_tokens": 3799,
+     "vu_tokens": 3799
+    },
+    {
+     "pair_id": "multi_turn_base_141:2:3",
+     "uv_tokens": 3248,
+     "vu_tokens": 3248
+    },
+    {
+     "pair_id": "multi_turn_base_143:3:4",
+     "uv_tokens": 3312,
+     "vu_tokens": 3312
+    },
+    {
+     "pair_id": "multi_turn_base_144:0:1",
+     "uv_tokens": 3784,
+     "vu_tokens": 3784
+    },
+    {
+     "pair_id": "multi_turn_base_146:2:3",
+     "uv_tokens": 2490,
+     "vu_tokens": 2490
+    },
+    {
+     "pair_id": "multi_turn_base_147:0:1",
+     "uv_tokens": 3783,
+     "vu_tokens": 3783
+    },
+    {
+     "pair_id": "multi_turn_base_148:0:1",
+     "uv_tokens": 3304,
+     "vu_tokens": 3304
+    },
+    {
+     "pair_id": "multi_turn_base_15:3:4",
+     "uv_tokens": 4523,
+     "vu_tokens": 4523
+    },
+    {
+     "pair_id": "multi_turn_base_15:4:5",
+     "uv_tokens": 4592,
+     "vu_tokens": 4592
+    },
+    {
+     "pair_id": "multi_turn_base_151:0:1",
+     "uv_tokens": 4241,
+     "vu_tokens": 4241
+    },
+    {
+     "pair_id": "multi_turn_base_151:1:2",
+     "uv_tokens": 4404,
+     "vu_tokens": 4404
+    },
+    {
+     "pair_id": "multi_turn_base_152:0:1",
+     "uv_tokens": 3964,
+     "vu_tokens": 3964
+    },
+    {
+     "pair_id": "multi_turn_base_155:0:1",
+     "uv_tokens": 3028,
+     "vu_tokens": 3028
+    },
+    {
+     "pair_id": "multi_turn_base_156:0:1",
+     "uv_tokens": 3946,
+     "vu_tokens": 3946
+    },
+    {
+     "pair_id": "multi_turn_base_158:1:2",
+     "uv_tokens": 3184,
+     "vu_tokens": 3184
+    },
+    {
+     "pair_id": "multi_turn_base_159:0:1",
+     "uv_tokens": 3038,
+     "vu_tokens": 3038
+    },
+    {
+     "pair_id": "multi_turn_base_160:0:1",
+     "uv_tokens": 3915,
+     "vu_tokens": 3915
+    },
+    {
+     "pair_id": "multi_turn_base_162:3:4",
+     "uv_tokens": 4215,
+     "vu_tokens": 4215
+    },
+    {
+     "pair_id": "multi_turn_base_163:0:1",
+     "uv_tokens": 3055,
+     "vu_tokens": 3055
+    },
+    {
+     "pair_id": "multi_turn_base_164:1:2",
+     "uv_tokens": 3101,
+     "vu_tokens": 3101
+    },
+    {
+     "pair_id": "multi_turn_base_167:1:2",
+     "uv_tokens": 3074,
+     "vu_tokens": 3074
+    },
+    {
+     "pair_id": "multi_turn_base_170:0:1",
+     "uv_tokens": 4332,
+     "vu_tokens": 4332
+    },
+    {
+     "pair_id": "multi_turn_base_170:5:6",
+     "uv_tokens": 4913,
+     "vu_tokens": 4913
+    },
+    {
+     "pair_id": "multi_turn_base_171:0:1",
+     "uv_tokens": 3618,
+     "vu_tokens": 3618
+    },
+    {
+     "pair_id": "multi_turn_base_171:1:2",
+     "uv_tokens": 3693,
+     "vu_tokens": 3693
+    },
+    {
+     "pair_id": "multi_turn_base_171:2:3",
+     "uv_tokens": 3868,
+     "vu_tokens": 3868
+    },
+    {
+     "pair_id": "multi_turn_base_171:4:5",
+     "uv_tokens": 4180,
+     "vu_tokens": 4180
+    },
+    {
+     "pair_id": "multi_turn_base_171:6:7",
+     "uv_tokens": 4326,
+     "vu_tokens": 4326
+    },
+    {
+     "pair_id": "multi_turn_base_173:1:2",
+     "uv_tokens": 3950,
+     "vu_tokens": 3950
+    },
+    {
+     "pair_id": "multi_turn_base_174:0:1",
+     "uv_tokens": 4194,
+     "vu_tokens": 4194
+    },
+    {
+     "pair_id": "multi_turn_base_174:1:2",
+     "uv_tokens": 4363,
+     "vu_tokens": 4363
+    },
+    {
+     "pair_id": "multi_turn_base_174:5:6",
+     "uv_tokens": 4857,
+     "vu_tokens": 4857
+    },
+    {
+     "pair_id": "multi_turn_base_175:0:1",
+     "uv_tokens": 4275,
+     "vu_tokens": 4275
+    },
+    {
+     "pair_id": "multi_turn_base_178:1:2",
+     "uv_tokens": 4136,
+     "vu_tokens": 4136
+    },
+    {
+     "pair_id": "multi_turn_base_18:1:2",
+     "uv_tokens": 4052,
+     "vu_tokens": 4052
+    },
+    {
+     "pair_id": "multi_turn_base_18:2:3",
+     "uv_tokens": 4118,
+     "vu_tokens": 4118
+    },
+    {
+     "pair_id": "multi_turn_base_18:3:4",
+     "uv_tokens": 4215,
+     "vu_tokens": 4215
+    },
+    {
+     "pair_id": "multi_turn_base_18:5:6",
+     "uv_tokens": 4344,
+     "vu_tokens": 4344
+    },
+    {
+     "pair_id": "multi_turn_base_180:0:1",
+     "uv_tokens": 3873,
+     "vu_tokens": 3873
+    },
+    {
+     "pair_id": "multi_turn_base_180:2:3",
+     "uv_tokens": 4091,
+     "vu_tokens": 4091
+    },
+    {
+     "pair_id": "multi_turn_base_183:1:2",
+     "uv_tokens": 4464,
+     "vu_tokens": 4464
+    },
+    {
+     "pair_id": "multi_turn_base_184:0:1",
+     "uv_tokens": 3697,
+     "vu_tokens": 3697
+    },
+    {
+     "pair_id": "multi_turn_base_185:0:1",
+     "uv_tokens": 3664,
+     "vu_tokens": 3664
+    },
+    {
+     "pair_id": "multi_turn_base_185:1:2",
+     "uv_tokens": 3832,
+     "vu_tokens": 3832
+    },
+    {
+     "pair_id": "multi_turn_base_188:0:1",
+     "uv_tokens": 4311,
+     "vu_tokens": 4311
+    },
+    {
+     "pair_id": "multi_turn_base_188:5:6",
+     "uv_tokens": 4944,
+     "vu_tokens": 4944
+    },
+    {
+     "pair_id": "multi_turn_base_189:0:1",
+     "uv_tokens": 4375,
+     "vu_tokens": 4375
+    },
+    {
+     "pair_id": "multi_turn_base_192:0:1",
+     "uv_tokens": 2893,
+     "vu_tokens": 2893
+    },
+    {
+     "pair_id": "multi_turn_base_194:0:1",
+     "uv_tokens": 3011,
+     "vu_tokens": 3011
+    },
+    {
+     "pair_id": "multi_turn_base_195:0:1",
+     "uv_tokens": 4268,
+     "vu_tokens": 4268
+    },
+    {
+     "pair_id": "multi_turn_base_195:3:4",
+     "uv_tokens": 4517,
+     "vu_tokens": 4517
+    },
+    {
+     "pair_id": "multi_turn_base_196:0:1",
+     "uv_tokens": 3904,
+     "vu_tokens": 3904
+    },
+    {
+     "pair_id": "multi_turn_base_196:2:3",
+     "uv_tokens": 4130,
+     "vu_tokens": 4130
+    },
+    {
+     "pair_id": "multi_turn_base_198:0:1",
+     "uv_tokens": 4391,
+     "vu_tokens": 4391
+    },
+    {
+     "pair_id": "multi_turn_base_198:2:3",
+     "uv_tokens": 4487,
+     "vu_tokens": 4487
+    },
+    {
+     "pair_id": "multi_turn_base_199:0:1",
+     "uv_tokens": 3683,
+     "vu_tokens": 3683
+    },
+    {
+     "pair_id": "multi_turn_base_25:2:3",
+     "uv_tokens": 2879,
+     "vu_tokens": 2879
+    },
+    {
+     "pair_id": "multi_turn_base_28:3:4",
+     "uv_tokens": 4402,
+     "vu_tokens": 4402
+    },
+    {
+     "pair_id": "multi_turn_base_29:0:1",
+     "uv_tokens": 2708,
+     "vu_tokens": 2708
+    },
+    {
+     "pair_id": "multi_turn_base_31:1:2",
+     "uv_tokens": 4334,
+     "vu_tokens": 4334
+    },
+    {
+     "pair_id": "multi_turn_base_31:2:3",
+     "uv_tokens": 4399,
+     "vu_tokens": 4399
+    },
+    {
+     "pair_id": "multi_turn_base_31:3:4",
+     "uv_tokens": 4468,
+     "vu_tokens": 4468
+    },
+    {
+     "pair_id": "multi_turn_base_32:0:1",
+     "uv_tokens": 4279,
+     "vu_tokens": 4279
+    },
+    {
+     "pair_id": "multi_turn_base_32:2:3",
+     "uv_tokens": 4369,
+     "vu_tokens": 4369
+    },
+    {
+     "pair_id": "multi_turn_base_34:1:2",
+     "uv_tokens": 4421,
+     "vu_tokens": 4421
+    },
+    {
+     "pair_id": "multi_turn_base_34:2:3",
+     "uv_tokens": 4453,
+     "vu_tokens": 4453
+    },
+    {
+     "pair_id": "multi_turn_base_35:4:5",
+     "uv_tokens": 4432,
+     "vu_tokens": 4432
+    },
+    {
+     "pair_id": "multi_turn_base_39:3:4",
+     "uv_tokens": 2833,
+     "vu_tokens": 2833
+    },
+    {
+     "pair_id": "multi_turn_base_39:5:6",
+     "uv_tokens": 2904,
+     "vu_tokens": 2904
+    },
+    {
+     "pair_id": "multi_turn_base_41:1:2",
+     "uv_tokens": 3400,
+     "vu_tokens": 3400
+    },
+    {
+     "pair_id": "multi_turn_base_41:2:3",
+     "uv_tokens": 3452,
+     "vu_tokens": 3452
+    },
+    {
+     "pair_id": "multi_turn_base_47:1:2",
+     "uv_tokens": 4326,
+     "vu_tokens": 4326
+    },
+    {
+     "pair_id": "multi_turn_base_48:2:3",
+     "uv_tokens": 3804,
+     "vu_tokens": 3804
+    },
+    {
+     "pair_id": "multi_turn_base_49:1:2",
+     "uv_tokens": 4396,
+     "vu_tokens": 4396
+    },
+    {
+     "pair_id": "multi_turn_base_5:2:3",
+     "uv_tokens": 4161,
+     "vu_tokens": 4161
+    },
+    {
+     "pair_id": "multi_turn_base_5:4:5",
+     "uv_tokens": 4322,
+     "vu_tokens": 4322
+    },
+    {
+     "pair_id": "multi_turn_base_51:3:4",
+     "uv_tokens": 3625,
+     "vu_tokens": 3625
+    },
+    {
+     "pair_id": "multi_turn_base_52:2:3",
+     "uv_tokens": 4127,
+     "vu_tokens": 4127
+    },
+    {
+     "pair_id": "multi_turn_base_53:1:2",
+     "uv_tokens": 4004,
+     "vu_tokens": 4004
+    },
+    {
+     "pair_id": "multi_turn_base_54:0:1",
+     "uv_tokens": 3902,
+     "vu_tokens": 3902
+    },
+    {
+     "pair_id": "multi_turn_base_54:1:2",
+     "uv_tokens": 3959,
+     "vu_tokens": 3959
+    },
+    {
+     "pair_id": "multi_turn_base_54:4:5",
+     "uv_tokens": 4289,
+     "vu_tokens": 4289
+    },
+    {
+     "pair_id": "multi_turn_base_55:1:2",
+     "uv_tokens": 3571,
+     "vu_tokens": 3571
+    },
+    {
+     "pair_id": "multi_turn_base_55:2:3",
+     "uv_tokens": 3628,
+     "vu_tokens": 3628
+    },
+    {
+     "pair_id": "multi_turn_base_56:0:1",
+     "uv_tokens": 2594,
+     "vu_tokens": 2594
+    },
+    {
+     "pair_id": "multi_turn_base_56:1:2",
+     "uv_tokens": 2674,
+     "vu_tokens": 2674
+    },
+    {
+     "pair_id": "multi_turn_base_56:5:6",
+     "uv_tokens": 2899,
+     "vu_tokens": 2899
+    },
+    {
+     "pair_id": "multi_turn_base_57:0:1",
+     "uv_tokens": 4115,
+     "vu_tokens": 4115
+    },
+    {
+     "pair_id": "multi_turn_base_57:1:2",
+     "uv_tokens": 4230,
+     "vu_tokens": 4230
+    },
+    {
+     "pair_id": "multi_turn_base_58:0:1",
+     "uv_tokens": 3880,
+     "vu_tokens": 3880
+    },
+    {
+     "pair_id": "multi_turn_base_58:1:2",
+     "uv_tokens": 3981,
+     "vu_tokens": 3981
+    },
+    {
+     "pair_id": "multi_turn_base_58:3:4",
+     "uv_tokens": 4122,
+     "vu_tokens": 4122
+    },
+    {
+     "pair_id": "multi_turn_base_58:5:6",
+     "uv_tokens": 4239,
+     "vu_tokens": 4239
+    },
+    {
+     "pair_id": "multi_turn_base_59:0:1",
+     "uv_tokens": 4106,
+     "vu_tokens": 4106
+    },
+    {
+     "pair_id": "multi_turn_base_59:1:2",
+     "uv_tokens": 4191,
+     "vu_tokens": 4191
+    },
+    {
+     "pair_id": "multi_turn_base_59:3:4",
+     "uv_tokens": 4309,
+     "vu_tokens": 4309
+    },
+    {
+     "pair_id": "multi_turn_base_59:6:7",
+     "uv_tokens": 4509,
+     "vu_tokens": 4509
+    },
+    {
+     "pair_id": "multi_turn_base_60:0:1",
+     "uv_tokens": 3557,
+     "vu_tokens": 3557
+    },
+    {
+     "pair_id": "multi_turn_base_61:0:1",
+     "uv_tokens": 3268,
+     "vu_tokens": 3268
+    },
+    {
+     "pair_id": "multi_turn_base_61:1:2",
+     "uv_tokens": 3321,
+     "vu_tokens": 3321
+    },
+    {
+     "pair_id": "multi_turn_base_61:2:3",
+     "uv_tokens": 3410,
+     "vu_tokens": 3410
+    },
+    {
+     "pair_id": "multi_turn_base_61:5:6",
+     "uv_tokens": 3604,
+     "vu_tokens": 3604
+    },
+    {
+     "pair_id": "multi_turn_base_62:0:1",
+     "uv_tokens": 3300,
+     "vu_tokens": 3300
+    },
+    {
+     "pair_id": "multi_turn_base_62:1:2",
+     "uv_tokens": 3353,
+     "vu_tokens": 3353
+    },
+    {
+     "pair_id": "multi_turn_base_62:2:3",
+     "uv_tokens": 3468,
+     "vu_tokens": 3468
+    },
+    {
+     "pair_id": "multi_turn_base_63:1:2",
+     "uv_tokens": 3400,
+     "vu_tokens": 3400
+    },
+    {
+     "pair_id": "multi_turn_base_63:2:3",
+     "uv_tokens": 3460,
+     "vu_tokens": 3460
+    },
+    {
+     "pair_id": "multi_turn_base_63:3:4",
+     "uv_tokens": 3517,
+     "vu_tokens": 3517
+    },
+    {
+     "pair_id": "multi_turn_base_63:6:7",
+     "uv_tokens": 3692,
+     "vu_tokens": 3692
+    },
+    {
+     "pair_id": "multi_turn_base_63:7:8",
+     "uv_tokens": 3745,
+     "vu_tokens": 3745
+    },
+    {
+     "pair_id": "multi_turn_base_64:0:1",
+     "uv_tokens": 2625,
+     "vu_tokens": 2625
+    },
+    {
+     "pair_id": "multi_turn_base_65:0:1",
+     "uv_tokens": 3984,
+     "vu_tokens": 3984
+    },
+    {
+     "pair_id": "multi_turn_base_65:1:2",
+     "uv_tokens": 4067,
+     "vu_tokens": 4067
+    },
+    {
+     "pair_id": "multi_turn_base_65:2:3",
+     "uv_tokens": 4152,
+     "vu_tokens": 4152
+    },
+    {
+     "pair_id": "multi_turn_base_65:3:4",
+     "uv_tokens": 4212,
+     "vu_tokens": 4212
+    },
+    {
+     "pair_id": "multi_turn_base_65:4:5",
+     "uv_tokens": 4269,
+     "vu_tokens": 4269
+    },
+    {
+     "pair_id": "multi_turn_base_66:2:3",
+     "uv_tokens": 2881,
+     "vu_tokens": 2881
+    },
+    {
+     "pair_id": "multi_turn_base_67:0:1",
+     "uv_tokens": 3252,
+     "vu_tokens": 3252
+    },
+    {
+     "pair_id": "multi_turn_base_67:1:2",
+     "uv_tokens": 3327,
+     "vu_tokens": 3327
+    },
+    {
+     "pair_id": "multi_turn_base_67:5:6",
+     "uv_tokens": 3567,
+     "vu_tokens": 3567
+    },
+    {
+     "pair_id": "multi_turn_base_68:1:2",
+     "uv_tokens": 4010,
+     "vu_tokens": 4010
+    },
+    {
+     "pair_id": "multi_turn_base_68:4:5",
+     "uv_tokens": 4291,
+     "vu_tokens": 4291
+    },
+    {
+     "pair_id": "multi_turn_base_69:0:1",
+     "uv_tokens": 3877,
+     "vu_tokens": 3877
+    },
+    {
+     "pair_id": "multi_turn_base_69:1:2",
+     "uv_tokens": 3930,
+     "vu_tokens": 3930
+    },
+    {
+     "pair_id": "multi_turn_base_69:2:3",
+     "uv_tokens": 3984,
+     "vu_tokens": 3984
+    },
+    {
+     "pair_id": "multi_turn_base_69:3:4",
+     "uv_tokens": 4069,
+     "vu_tokens": 4069
+    },
+    {
+     "pair_id": "multi_turn_base_69:5:6",
+     "uv_tokens": 4186,
+     "vu_tokens": 4186
+    },
+    {
+     "pair_id": "multi_turn_base_70:0:1",
+     "uv_tokens": 2637,
+     "vu_tokens": 2637
+    },
+    {
+     "pair_id": "multi_turn_base_70:1:2",
+     "uv_tokens": 2699,
+     "vu_tokens": 2699
+    },
+    {
+     "pair_id": "multi_turn_base_70:2:3",
+     "uv_tokens": 2759,
+     "vu_tokens": 2759
+    },
+    {
+     "pair_id": "multi_turn_base_70:3:4",
+     "uv_tokens": 2816,
+     "vu_tokens": 2816
+    },
+    {
+     "pair_id": "multi_turn_base_70:6:7",
+     "uv_tokens": 3054,
+     "vu_tokens": 3054
+    },
+    {
+     "pair_id": "multi_turn_base_71:0:1",
+     "uv_tokens": 2574,
+     "vu_tokens": 2574
+    },
+    {
+     "pair_id": "multi_turn_base_71:1:2",
+     "uv_tokens": 2661,
+     "vu_tokens": 2661
+    },
+    {
+     "pair_id": "multi_turn_base_71:5:6",
+     "uv_tokens": 2896,
+     "vu_tokens": 2896
+    },
+    {
+     "pair_id": "multi_turn_base_72:1:2",
+     "uv_tokens": 3356,
+     "vu_tokens": 3356
+    },
+    {
+     "pair_id": "multi_turn_base_72:5:6",
+     "uv_tokens": 3716,
+     "vu_tokens": 3716
+    },
+    {
+     "pair_id": "multi_turn_base_73:1:2",
+     "uv_tokens": 2736,
+     "vu_tokens": 2736
+    },
+    {
+     "pair_id": "multi_turn_base_73:2:3",
+     "uv_tokens": 2793,
+     "vu_tokens": 2793
+    },
+    {
+     "pair_id": "multi_turn_base_74:0:1",
+     "uv_tokens": 4165,
+     "vu_tokens": 4165
+    },
+    {
+     "pair_id": "multi_turn_base_74:2:3",
+     "uv_tokens": 4282,
+     "vu_tokens": 4282
+    },
+    {
+     "pair_id": "multi_turn_base_75:1:2",
+     "uv_tokens": 4165,
+     "vu_tokens": 4165
+    },
+    {
+     "pair_id": "multi_turn_base_76:0:1",
+     "uv_tokens": 3926,
+     "vu_tokens": 3926
+    },
+    {
+     "pair_id": "multi_turn_base_77:0:1",
+     "uv_tokens": 3871,
+     "vu_tokens": 3871
+    },
+    {
+     "pair_id": "multi_turn_base_77:1:2",
+     "uv_tokens": 3970,
+     "vu_tokens": 3970
+    },
+    {
+     "pair_id": "multi_turn_base_78:0:1",
+     "uv_tokens": 4002,
+     "vu_tokens": 4002
+    },
+    {
+     "pair_id": "multi_turn_base_79:1:2",
+     "uv_tokens": 2716,
+     "vu_tokens": 2716
+    },
+    {
+     "pair_id": "multi_turn_base_8:2:3",
+     "uv_tokens": 4362,
+     "vu_tokens": 4362
+    },
+    {
+     "pair_id": "multi_turn_base_80:0:1",
+     "uv_tokens": 4095,
+     "vu_tokens": 4095
+    },
+    {
+     "pair_id": "multi_turn_base_80:1:2",
+     "uv_tokens": 4184,
+     "vu_tokens": 4184
+    },
+    {
+     "pair_id": "multi_turn_base_80:5:6",
+     "uv_tokens": 4454,
+     "vu_tokens": 4454
+    },
+    {
+     "pair_id": "multi_turn_base_81:0:1",
+     "uv_tokens": 4200,
+     "vu_tokens": 4200
+    },
+    {
+     "pair_id": "multi_turn_base_81:2:3",
+     "uv_tokens": 4317,
+     "vu_tokens": 4317
+    },
+    {
+     "pair_id": "multi_turn_base_81:4:5",
+     "uv_tokens": 4483,
+     "vu_tokens": 4483
+    },
+    {
+     "pair_id": "multi_turn_base_82:0:1",
+     "uv_tokens": 2672,
+     "vu_tokens": 2672
+    },
+    {
+     "pair_id": "multi_turn_base_82:1:2",
+     "uv_tokens": 2799,
+     "vu_tokens": 2799
+    },
+    {
+     "pair_id": "multi_turn_base_82:3:4",
+     "uv_tokens": 2916,
+     "vu_tokens": 2916
+    },
+    {
+     "pair_id": "multi_turn_base_82:5:6",
+     "uv_tokens": 3033,
+     "vu_tokens": 3033
+    },
+    {
+     "pair_id": "multi_turn_base_83:0:1",
+     "uv_tokens": 2663,
+     "vu_tokens": 2663
+    },
+    {
+     "pair_id": "multi_turn_base_83:2:3",
+     "uv_tokens": 2780,
+     "vu_tokens": 2780
+    },
+    {
+     "pair_id": "multi_turn_base_84:0:1",
+     "uv_tokens": 2621,
+     "vu_tokens": 2621
+    },
+    {
+     "pair_id": "multi_turn_base_84:1:2",
+     "uv_tokens": 2681,
+     "vu_tokens": 2681
+    },
+    {
+     "pair_id": "multi_turn_base_84:2:3",
+     "uv_tokens": 2738,
+     "vu_tokens": 2738
+    },
+    {
+     "pair_id": "multi_turn_base_85:0:1",
+     "uv_tokens": 2592,
+     "vu_tokens": 2592
+    },
+    {
+     "pair_id": "multi_turn_base_85:1:2",
+     "uv_tokens": 2645,
+     "vu_tokens": 2645
+    },
+    {
+     "pair_id": "multi_turn_base_85:2:3",
+     "uv_tokens": 2718,
+     "vu_tokens": 2718
+    },
+    {
+     "pair_id": "multi_turn_base_85:4:5",
+     "uv_tokens": 2820,
+     "vu_tokens": 2820
+    },
+    {
+     "pair_id": "multi_turn_base_85:5:6",
+     "uv_tokens": 2877,
+     "vu_tokens": 2877
+    },
+    {
+     "pair_id": "multi_turn_base_86:0:1",
+     "uv_tokens": 3913,
+     "vu_tokens": 3913
+    },
+    {
+     "pair_id": "multi_turn_base_86:1:2",
+     "uv_tokens": 3970,
+     "vu_tokens": 3970
+    },
+    {
+     "pair_id": "multi_turn_base_86:3:4",
+     "uv_tokens": 4134,
+     "vu_tokens": 4134
+    },
+    {
+     "pair_id": "multi_turn_base_86:5:6",
+     "uv_tokens": 4318,
+     "vu_tokens": 4318
+    },
+    {
+     "pair_id": "multi_turn_base_87:2:3",
+     "uv_tokens": 2826,
+     "vu_tokens": 2826
+    },
+    {
+     "pair_id": "multi_turn_base_87:3:4",
+     "uv_tokens": 2883,
+     "vu_tokens": 2883
+    },
+    {
+     "pair_id": "multi_turn_base_88:1:2",
+     "uv_tokens": 3990,
+     "vu_tokens": 3990
+    },
+    {
+     "pair_id": "multi_turn_base_88:2:3",
+     "uv_tokens": 4132,
+     "vu_tokens": 4132
+    },
+    {
+     "pair_id": "multi_turn_base_89:0:1",
+     "uv_tokens": 2584,
+     "vu_tokens": 2584
+    },
+    {
+     "pair_id": "multi_turn_base_89:1:2",
+     "uv_tokens": 2669,
+     "vu_tokens": 2669
+    },
+    {
+     "pair_id": "multi_turn_base_89:5:6",
+     "uv_tokens": 2939,
+     "vu_tokens": 2939
+    },
+    {
+     "pair_id": "multi_turn_base_90:0:1",
+     "uv_tokens": 3909,
+     "vu_tokens": 3909
+    },
+    {
+     "pair_id": "multi_turn_base_90:1:2",
+     "uv_tokens": 3969,
+     "vu_tokens": 3969
+    },
+    {
+     "pair_id": "multi_turn_base_90:2:3",
+     "uv_tokens": 4026,
+     "vu_tokens": 4026
+    },
+    {
+     "pair_id": "multi_turn_base_90:5:6",
+     "uv_tokens": 4189,
+     "vu_tokens": 4189
+    },
+    {
+     "pair_id": "multi_turn_base_90:6:7",
+     "uv_tokens": 4295,
+     "vu_tokens": 4295
+    },
+    {
+     "pair_id": "multi_turn_base_91:0:1",
+     "uv_tokens": 3346,
+     "vu_tokens": 3346
+    },
+    {
+     "pair_id": "multi_turn_base_92:3:4",
+     "uv_tokens": 2874,
+     "vu_tokens": 2874
+    },
+    {
+     "pair_id": "multi_turn_base_92:6:7",
+     "uv_tokens": 3102,
+     "vu_tokens": 3102
+    },
+    {
+     "pair_id": "multi_turn_base_93:1:2",
+     "uv_tokens": 2689,
+     "vu_tokens": 2689
+    },
+    {
+     "pair_id": "multi_turn_base_93:2:3",
+     "uv_tokens": 2746,
+     "vu_tokens": 2746
+    },
+    {
+     "pair_id": "multi_turn_base_93:4:5",
+     "uv_tokens": 2915,
+     "vu_tokens": 2915
+    },
+    {
+     "pair_id": "multi_turn_base_94:2:3",
+     "uv_tokens": 2815,
+     "vu_tokens": 2815
+    },
+    {
+     "pair_id": "multi_turn_base_94:3:4",
+     "uv_tokens": 2918,
+     "vu_tokens": 2918
+    },
+    {
+     "pair_id": "multi_turn_base_95:3:4",
+     "uv_tokens": 3530,
+     "vu_tokens": 3530
+    },
+    {
+     "pair_id": "multi_turn_base_96:0:1",
+     "uv_tokens": 2652,
+     "vu_tokens": 2652
+    },
+    {
+     "pair_id": "multi_turn_base_96:3:4",
+     "uv_tokens": 2838,
+     "vu_tokens": 2838
+    },
+    {
+     "pair_id": "multi_turn_base_97:0:1",
+     "uv_tokens": 3282,
+     "vu_tokens": 3282
+    },
+    {
+     "pair_id": "multi_turn_base_97:1:2",
+     "uv_tokens": 3396,
+     "vu_tokens": 3396
+    },
+    {
+     "pair_id": "multi_turn_base_97:5:6",
+     "uv_tokens": 3680,
+     "vu_tokens": 3680
+    },
+    {
+     "pair_id": "multi_turn_base_98:4:5",
+     "uv_tokens": 4413,
+     "vu_tokens": 4413
+    },
+    {
+     "pair_id": "multi_turn_base_99:3:4",
+     "uv_tokens": 2867,
+     "vu_tokens": 2867
+    }
+   ]
+  },
+  "xlam2_8b": {
+   "repo_id": "Salesforce/Llama-xLAM-2-8b-fc-r",
+   "revision": "a0efe39a575ef33d1d233cb2e799ae053b636c0e",
+   "pairs": 233,
+   "equal": 233,
+   "rows": [
+    {
+     "pair_id": "multi_turn_base_10:7:8",
+     "uv_tokens": 4537,
+     "vu_tokens": 4537
+    },
+    {
+     "pair_id": "multi_turn_base_101:0:1",
+     "uv_tokens": 6536,
+     "vu_tokens": 6536
+    },
+    {
+     "pair_id": "multi_turn_base_102:0:1",
+     "uv_tokens": 6685,
+     "vu_tokens": 6685
+    },
+    {
+     "pair_id": "multi_turn_base_103:2:3",
+     "uv_tokens": 6684,
+     "vu_tokens": 6684
+    },
+    {
+     "pair_id": "multi_turn_base_105:1:2",
+     "uv_tokens": 4731,
+     "vu_tokens": 4731
+    },
+    {
+     "pair_id": "multi_turn_base_106:0:1",
+     "uv_tokens": 6756,
+     "vu_tokens": 6756
+    },
+    {
+     "pair_id": "multi_turn_base_108:1:2",
+     "uv_tokens": 6688,
+     "vu_tokens": 6688
+    },
+    {
+     "pair_id": "multi_turn_base_110:1:2",
+     "uv_tokens": 6848,
+     "vu_tokens": 6848
+    },
+    {
+     "pair_id": "multi_turn_base_113:1:2",
+     "uv_tokens": 6597,
+     "vu_tokens": 6597
+    },
+    {
+     "pair_id": "multi_turn_base_115:0:1",
+     "uv_tokens": 4639,
+     "vu_tokens": 4639
+    },
+    {
+     "pair_id": "multi_turn_base_118:2:3",
+     "uv_tokens": 4888,
+     "vu_tokens": 4888
+    },
+    {
+     "pair_id": "multi_turn_base_120:0:1",
+     "uv_tokens": 4634,
+     "vu_tokens": 4634
+    },
+    {
+     "pair_id": "multi_turn_base_120:2:3",
+     "uv_tokens": 4799,
+     "vu_tokens": 4799
+    },
+    {
+     "pair_id": "multi_turn_base_121:1:2",
+     "uv_tokens": 4805,
+     "vu_tokens": 4805
+    },
+    {
+     "pair_id": "multi_turn_base_122:0:1",
+     "uv_tokens": 4680,
+     "vu_tokens": 4680
+    },
+    {
+     "pair_id": "multi_turn_base_123:0:1",
+     "uv_tokens": 4687,
+     "vu_tokens": 4687
+    },
+    {
+     "pair_id": "multi_turn_base_123:1:2",
+     "uv_tokens": 4787,
+     "vu_tokens": 4787
+    },
+    {
+     "pair_id": "multi_turn_base_124:0:1",
+     "uv_tokens": 7709,
+     "vu_tokens": 7709
+    },
+    {
+     "pair_id": "multi_turn_base_124:2:3",
+     "uv_tokens": 7908,
+     "vu_tokens": 7908
+    },
+    {
+     "pair_id": "multi_turn_base_125:1:2",
+     "uv_tokens": 6836,
+     "vu_tokens": 6836
+    },
+    {
+     "pair_id": "multi_turn_base_126:1:2",
+     "uv_tokens": 4836,
+     "vu_tokens": 4836
+    },
+    {
+     "pair_id": "multi_turn_base_127:2:3",
+     "uv_tokens": 4855,
+     "vu_tokens": 4855
+    },
+    {
+     "pair_id": "multi_turn_base_128:0:1",
+     "uv_tokens": 4691,
+     "vu_tokens": 4691
+    },
+    {
+     "pair_id": "multi_turn_base_128:2:3",
+     "uv_tokens": 4868,
+     "vu_tokens": 4868
+    },
+    {
+     "pair_id": "multi_turn_base_129:0:1",
+     "uv_tokens": 6698,
+     "vu_tokens": 6698
+    },
+    {
+     "pair_id": "multi_turn_base_129:2:3",
+     "uv_tokens": 6880,
+     "vu_tokens": 6880
+    },
+    {
+     "pair_id": "multi_turn_base_130:0:1",
+     "uv_tokens": 4683,
+     "vu_tokens": 4683
+    },
+    {
+     "pair_id": "multi_turn_base_132:0:1",
+     "uv_tokens": 4652,
+     "vu_tokens": 4652
+    },
+    {
+     "pair_id": "multi_turn_base_132:2:3",
+     "uv_tokens": 4788,
+     "vu_tokens": 4788
+    },
+    {
+     "pair_id": "multi_turn_base_134:0:1",
+     "uv_tokens": 7738,
+     "vu_tokens": 7738
+    },
+    {
+     "pair_id": "multi_turn_base_135:0:1",
+     "uv_tokens": 4641,
+     "vu_tokens": 4641
+    },
+    {
+     "pair_id": "multi_turn_base_135:2:3",
+     "uv_tokens": 4790,
+     "vu_tokens": 4790
+    },
+    {
+     "pair_id": "multi_turn_base_136:0:1",
+     "uv_tokens": 7698,
+     "vu_tokens": 7698
+    },
+    {
+     "pair_id": "multi_turn_base_14:4:5",
+     "uv_tokens": 6406,
+     "vu_tokens": 6406
+    },
+    {
+     "pair_id": "multi_turn_base_141:2:3",
+     "uv_tokens": 6774,
+     "vu_tokens": 6774
+    },
+    {
+     "pair_id": "multi_turn_base_143:3:4",
+     "uv_tokens": 6825,
+     "vu_tokens": 6825
+    },
+    {
+     "pair_id": "multi_turn_base_144:0:1",
+     "uv_tokens": 7629,
+     "vu_tokens": 7629
+    },
+    {
+     "pair_id": "multi_turn_base_146:2:3",
+     "uv_tokens": 4844,
+     "vu_tokens": 4844
+    },
+    {
+     "pair_id": "multi_turn_base_147:0:1",
+     "uv_tokens": 8087,
+     "vu_tokens": 8087
+    },
+    {
+     "pair_id": "multi_turn_base_148:0:1",
+     "uv_tokens": 6751,
+     "vu_tokens": 6751
+    },
+    {
+     "pair_id": "multi_turn_base_15:3:4",
+     "uv_tokens": 7432,
+     "vu_tokens": 7432
+    },
+    {
+     "pair_id": "multi_turn_base_15:4:5",
+     "uv_tokens": 7501,
+     "vu_tokens": 7501
+    },
+    {
+     "pair_id": "multi_turn_base_151:0:1",
+     "uv_tokens": 8413,
+     "vu_tokens": 8413
+    },
+    {
+     "pair_id": "multi_turn_base_151:1:2",
+     "uv_tokens": 8554,
+     "vu_tokens": 8554
+    },
+    {
+     "pair_id": "multi_turn_base_152:0:1",
+     "uv_tokens": 7266,
+     "vu_tokens": 7266
+    },
+    {
+     "pair_id": "multi_turn_base_155:0:1",
+     "uv_tokens": 5243,
+     "vu_tokens": 5243
+    },
+    {
+     "pair_id": "multi_turn_base_156:0:1",
+     "uv_tokens": 7257,
+     "vu_tokens": 7257
+    },
+    {
+     "pair_id": "multi_turn_base_158:1:2",
+     "uv_tokens": 5393,
+     "vu_tokens": 5393
+    },
+    {
+     "pair_id": "multi_turn_base_159:0:1",
+     "uv_tokens": 5275,
+     "vu_tokens": 5275
+    },
+    {
+     "pair_id": "multi_turn_base_160:0:1",
+     "uv_tokens": 7238,
+     "vu_tokens": 7238
+    },
+    {
+     "pair_id": "multi_turn_base_162:3:4",
+     "uv_tokens": 7545,
+     "vu_tokens": 7545
+    },
+    {
+     "pair_id": "multi_turn_base_163:0:1",
+     "uv_tokens": 5266,
+     "vu_tokens": 5266
+    },
+    {
+     "pair_id": "multi_turn_base_164:1:2",
+     "uv_tokens": 5320,
+     "vu_tokens": 5320
+    },
+    {
+     "pair_id": "multi_turn_base_167:1:2",
+     "uv_tokens": 5291,
+     "vu_tokens": 5291
+    },
+    {
+     "pair_id": "multi_turn_base_170:0:1",
+     "uv_tokens": 8495,
+     "vu_tokens": 8495
+    },
+    {
+     "pair_id": "multi_turn_base_170:5:6",
+     "uv_tokens": 9046,
+     "vu_tokens": 9046
+    },
+    {
+     "pair_id": "multi_turn_base_171:0:1",
+     "uv_tokens": 7016,
+     "vu_tokens": 7016
+    },
+    {
+     "pair_id": "multi_turn_base_171:1:2",
+     "uv_tokens": 7085,
+     "vu_tokens": 7085
+    },
+    {
+     "pair_id": "multi_turn_base_171:2:3",
+     "uv_tokens": 7240,
+     "vu_tokens": 7240
+    },
+    {
+     "pair_id": "multi_turn_base_171:4:5",
+     "uv_tokens": 7509,
+     "vu_tokens": 7509
+    },
+    {
+     "pair_id": "multi_turn_base_171:6:7",
+     "uv_tokens": 7649,
+     "vu_tokens": 7649
+    },
+    {
+     "pair_id": "multi_turn_base_173:1:2",
+     "uv_tokens": 7272,
+     "vu_tokens": 7272
+    },
+    {
+     "pair_id": "multi_turn_base_174:0:1",
+     "uv_tokens": 8374,
+     "vu_tokens": 8374
+    },
+    {
+     "pair_id": "multi_turn_base_174:1:2",
+     "uv_tokens": 8525,
+     "vu_tokens": 8525
+    },
+    {
+     "pair_id": "multi_turn_base_174:5:6",
+     "uv_tokens": 8973,
+     "vu_tokens": 8973
+    },
+    {
+     "pair_id": "multi_turn_base_175:0:1",
+     "uv_tokens": 8442,
+     "vu_tokens": 8442
+    },
+    {
+     "pair_id": "multi_turn_base_178:1:2",
+     "uv_tokens": 7408,
+     "vu_tokens": 7408
+    },
+    {
+     "pair_id": "multi_turn_base_18:1:2",
+     "uv_tokens": 7437,
+     "vu_tokens": 7437
+    },
+    {
+     "pair_id": "multi_turn_base_18:2:3",
+     "uv_tokens": 7498,
+     "vu_tokens": 7498
+    },
+    {
+     "pair_id": "multi_turn_base_18:3:4",
+     "uv_tokens": 7590,
+     "vu_tokens": 7590
+    },
+    {
+     "pair_id": "multi_turn_base_18:5:6",
+     "uv_tokens": 7717,
+     "vu_tokens": 7717
+    },
+    {
+     "pair_id": "multi_turn_base_180:0:1",
+     "uv_tokens": 7198,
+     "vu_tokens": 7198
+    },
+    {
+     "pair_id": "multi_turn_base_180:2:3",
+     "uv_tokens": 7397,
+     "vu_tokens": 7397
+    },
+    {
+     "pair_id": "multi_turn_base_183:1:2",
+     "uv_tokens": 8608,
+     "vu_tokens": 8608
+    },
+    {
+     "pair_id": "multi_turn_base_184:0:1",
+     "uv_tokens": 7093,
+     "vu_tokens": 7093
+    },
+    {
+     "pair_id": "multi_turn_base_185:0:1",
+     "uv_tokens": 7073,
+     "vu_tokens": 7073
+    },
+    {
+     "pair_id": "multi_turn_base_185:1:2",
+     "uv_tokens": 7215,
+     "vu_tokens": 7215
+    },
+    {
+     "pair_id": "multi_turn_base_188:0:1",
+     "uv_tokens": 8494,
+     "vu_tokens": 8494
+    },
+    {
+     "pair_id": "multi_turn_base_188:5:6",
+     "uv_tokens": 9098,
+     "vu_tokens": 9098
+    },
+    {
+     "pair_id": "multi_turn_base_189:0:1",
+     "uv_tokens": 8538,
+     "vu_tokens": 8538
+    },
+    {
+     "pair_id": "multi_turn_base_192:0:1",
+     "uv_tokens": 5141,
+     "vu_tokens": 5141
+    },
+    {
+     "pair_id": "multi_turn_base_194:0:1",
+     "uv_tokens": 5248,
+     "vu_tokens": 5248
+    },
+    {
+     "pair_id": "multi_turn_base_195:0:1",
+     "uv_tokens": 8434,
+     "vu_tokens": 8434
+    },
+    {
+     "pair_id": "multi_turn_base_195:3:4",
+     "uv_tokens": 8676,
+     "vu_tokens": 8676
+    },
+    {
+     "pair_id": "multi_turn_base_196:0:1",
+     "uv_tokens": 7229,
+     "vu_tokens": 7229
+    },
+    {
+     "pair_id": "multi_turn_base_196:2:3",
+     "uv_tokens": 7434,
+     "vu_tokens": 7434
+    },
+    {
+     "pair_id": "multi_turn_base_198:0:1",
+     "uv_tokens": 8556,
+     "vu_tokens": 8556
+    },
+    {
+     "pair_id": "multi_turn_base_198:2:3",
+     "uv_tokens": 8646,
+     "vu_tokens": 8646
+    },
+    {
+     "pair_id": "multi_turn_base_199:0:1",
+     "uv_tokens": 7071,
+     "vu_tokens": 7071
+    },
+    {
+     "pair_id": "multi_turn_base_25:2:3",
+     "uv_tokens": 4309,
+     "vu_tokens": 4309
+    },
+    {
+     "pair_id": "multi_turn_base_28:3:4",
+     "uv_tokens": 7312,
+     "vu_tokens": 7312
+    },
+    {
+     "pair_id": "multi_turn_base_29:0:1",
+     "uv_tokens": 4144,
+     "vu_tokens": 4144
+    },
+    {
+     "pair_id": "multi_turn_base_31:1:2",
+     "uv_tokens": 7245,
+     "vu_tokens": 7245
+    },
+    {
+     "pair_id": "multi_turn_base_31:2:3",
+     "uv_tokens": 7311,
+     "vu_tokens": 7311
+    },
+    {
+     "pair_id": "multi_turn_base_31:3:4",
+     "uv_tokens": 7381,
+     "vu_tokens": 7381
+    },
+    {
+     "pair_id": "multi_turn_base_32:0:1",
+     "uv_tokens": 7180,
+     "vu_tokens": 7180
+    },
+    {
+     "pair_id": "multi_turn_base_32:2:3",
+     "uv_tokens": 7271,
+     "vu_tokens": 7271
+    },
+    {
+     "pair_id": "multi_turn_base_34:1:2",
+     "uv_tokens": 7304,
+     "vu_tokens": 7304
+    },
+    {
+     "pair_id": "multi_turn_base_34:2:3",
+     "uv_tokens": 7337,
+     "vu_tokens": 7337
+    },
+    {
+     "pair_id": "multi_turn_base_35:4:5",
+     "uv_tokens": 7346,
+     "vu_tokens": 7346
+    },
+    {
+     "pair_id": "multi_turn_base_39:3:4",
+     "uv_tokens": 4274,
+     "vu_tokens": 4274
+    },
+    {
+     "pair_id": "multi_turn_base_39:5:6",
+     "uv_tokens": 4347,
+     "vu_tokens": 4347
+    },
+    {
+     "pair_id": "multi_turn_base_41:1:2",
+     "uv_tokens": 6010,
+     "vu_tokens": 6010
+    },
+    {
+     "pair_id": "multi_turn_base_41:2:3",
+     "uv_tokens": 6059,
+     "vu_tokens": 6059
+    },
+    {
+     "pair_id": "multi_turn_base_47:1:2",
+     "uv_tokens": 7213,
+     "vu_tokens": 7213
+    },
+    {
+     "pair_id": "multi_turn_base_48:2:3",
+     "uv_tokens": 6335,
+     "vu_tokens": 6335
+    },
+    {
+     "pair_id": "multi_turn_base_49:1:2",
+     "uv_tokens": 7306,
+     "vu_tokens": 7306
+    },
+    {
+     "pair_id": "multi_turn_base_5:2:3",
+     "uv_tokens": 7545,
+     "vu_tokens": 7545
+    },
+    {
+     "pair_id": "multi_turn_base_5:4:5",
+     "uv_tokens": 7706,
+     "vu_tokens": 7706
+    },
+    {
+     "pair_id": "multi_turn_base_51:3:4",
+     "uv_tokens": 7810,
+     "vu_tokens": 7810
+    },
+    {
+     "pair_id": "multi_turn_base_52:2:3",
+     "uv_tokens": 9086,
+     "vu_tokens": 9086
+    },
+    {
+     "pair_id": "multi_turn_base_53:1:2",
+     "uv_tokens": 8961,
+     "vu_tokens": 8961
+    },
+    {
+     "pair_id": "multi_turn_base_54:0:1",
+     "uv_tokens": 8861,
+     "vu_tokens": 8861
+    },
+    {
+     "pair_id": "multi_turn_base_54:1:2",
+     "uv_tokens": 8917,
+     "vu_tokens": 8917
+    },
+    {
+     "pair_id": "multi_turn_base_54:4:5",
+     "uv_tokens": 9241,
+     "vu_tokens": 9241
+    },
+    {
+     "pair_id": "multi_turn_base_55:1:2",
+     "uv_tokens": 7692,
+     "vu_tokens": 7692
+    },
+    {
+     "pair_id": "multi_turn_base_55:2:3",
+     "uv_tokens": 7748,
+     "vu_tokens": 7748
+    },
+    {
+     "pair_id": "multi_turn_base_56:0:1",
+     "uv_tokens": 5613,
+     "vu_tokens": 5613
+    },
+    {
+     "pair_id": "multi_turn_base_56:1:2",
+     "uv_tokens": 5685,
+     "vu_tokens": 5685
+    },
+    {
+     "pair_id": "multi_turn_base_56:5:6",
+     "uv_tokens": 5909,
+     "vu_tokens": 5909
+    },
+    {
+     "pair_id": "multi_turn_base_57:0:1",
+     "uv_tokens": 8606,
+     "vu_tokens": 8606
+    },
+    {
+     "pair_id": "multi_turn_base_57:1:2",
+     "uv_tokens": 8713,
+     "vu_tokens": 8713
+    },
+    {
+     "pair_id": "multi_turn_base_58:0:1",
+     "uv_tokens": 8845,
+     "vu_tokens": 8845
+    },
+    {
+     "pair_id": "multi_turn_base_58:1:2",
+     "uv_tokens": 8938,
+     "vu_tokens": 8938
+    },
+    {
+     "pair_id": "multi_turn_base_58:3:4",
+     "uv_tokens": 9067,
+     "vu_tokens": 9067
+    },
+    {
+     "pair_id": "multi_turn_base_58:5:6",
+     "uv_tokens": 9184,
+     "vu_tokens": 9184
+    },
+    {
+     "pair_id": "multi_turn_base_59:0:1",
+     "uv_tokens": 8597,
+     "vu_tokens": 8597
+    },
+    {
+     "pair_id": "multi_turn_base_59:1:2",
+     "uv_tokens": 8675,
+     "vu_tokens": 8675
+    },
+    {
+     "pair_id": "multi_turn_base_59:3:4",
+     "uv_tokens": 8790,
+     "vu_tokens": 8790
+    },
+    {
+     "pair_id": "multi_turn_base_59:6:7",
+     "uv_tokens": 8989,
+     "vu_tokens": 8989
+    },
+    {
+     "pair_id": "multi_turn_base_60:0:1",
+     "uv_tokens": 7678,
+     "vu_tokens": 7678
+    },
+    {
+     "pair_id": "multi_turn_base_61:0:1",
+     "uv_tokens": 7462,
+     "vu_tokens": 7462
+    },
+    {
+     "pair_id": "multi_turn_base_61:1:2",
+     "uv_tokens": 7508,
+     "vu_tokens": 7508
+    },
+    {
+     "pair_id": "multi_turn_base_61:2:3",
+     "uv_tokens": 7596,
+     "vu_tokens": 7596
+    },
+    {
+     "pair_id": "multi_turn_base_61:5:6",
+     "uv_tokens": 7790,
+     "vu_tokens": 7790
+    },
+    {
+     "pair_id": "multi_turn_base_62:0:1",
+     "uv_tokens": 7494,
+     "vu_tokens": 7494
+    },
+    {
+     "pair_id": "multi_turn_base_62:1:2",
+     "uv_tokens": 7540,
+     "vu_tokens": 7540
+    },
+    {
+     "pair_id": "multi_turn_base_62:2:3",
+     "uv_tokens": 7647,
+     "vu_tokens": 7647
+    },
+    {
+     "pair_id": "multi_turn_base_63:1:2",
+     "uv_tokens": 7585,
+     "vu_tokens": 7585
+    },
+    {
+     "pair_id": "multi_turn_base_63:2:3",
+     "uv_tokens": 7646,
+     "vu_tokens": 7646
+    },
+    {
+     "pair_id": "multi_turn_base_63:3:4",
+     "uv_tokens": 7702,
+     "vu_tokens": 7702
+    },
+    {
+     "pair_id": "multi_turn_base_63:6:7",
+     "uv_tokens": 7871,
+     "vu_tokens": 7871
+    },
+    {
+     "pair_id": "multi_turn_base_63:7:8",
+     "uv_tokens": 7917,
+     "vu_tokens": 7917
+    },
+    {
+     "pair_id": "multi_turn_base_64:0:1",
+     "uv_tokens": 5648,
+     "vu_tokens": 5648
+    },
+    {
+     "pair_id": "multi_turn_base_65:0:1",
+     "uv_tokens": 8940,
+     "vu_tokens": 8940
+    },
+    {
+     "pair_id": "multi_turn_base_65:1:2",
+     "uv_tokens": 9020,
+     "vu_tokens": 9020
+    },
+    {
+     "pair_id": "multi_turn_base_65:2:3",
+     "uv_tokens": 9104,
+     "vu_tokens": 9104
+    },
+    {
+     "pair_id": "multi_turn_base_65:3:4",
+     "uv_tokens": 9165,
+     "vu_tokens": 9165
+    },
+    {
+     "pair_id": "multi_turn_base_65:4:5",
+     "uv_tokens": 9221,
+     "vu_tokens": 9221
+    },
+    {
+     "pair_id": "multi_turn_base_66:2:3",
+     "uv_tokens": 5894,
+     "vu_tokens": 5894
+    },
+    {
+     "pair_id": "multi_turn_base_67:0:1",
+     "uv_tokens": 7446,
+     "vu_tokens": 7446
+    },
+    {
+     "pair_id": "multi_turn_base_67:1:2",
+     "uv_tokens": 7514,
+     "vu_tokens": 7514
+    },
+    {
+     "pair_id": "multi_turn_base_67:5:6",
+     "uv_tokens": 7752,
+     "vu_tokens": 7752
+    },
+    {
+     "pair_id": "multi_turn_base_68:1:2",
+     "uv_tokens": 8978,
+     "vu_tokens": 8978
+    },
+    {
+     "pair_id": "multi_turn_base_68:4:5",
+     "uv_tokens": 9250,
+     "vu_tokens": 9250
+    },
+    {
+     "pair_id": "multi_turn_base_69:0:1",
+     "uv_tokens": 8841,
+     "vu_tokens": 8841
+    },
+    {
+     "pair_id": "multi_turn_base_69:1:2",
+     "uv_tokens": 8887,
+     "vu_tokens": 8887
+    },
+    {
+     "pair_id": "multi_turn_base_69:2:3",
+     "uv_tokens": 8930,
+     "vu_tokens": 8930
+    },
+    {
+     "pair_id": "multi_turn_base_69:3:4",
+     "uv_tokens": 9012,
+     "vu_tokens": 9012
+    },
+    {
+     "pair_id": "multi_turn_base_69:5:6",
+     "uv_tokens": 9129,
+     "vu_tokens": 9129
+    },
+    {
+     "pair_id": "multi_turn_base_70:0:1",
+     "uv_tokens": 5653,
+     "vu_tokens": 5653
+    },
+    {
+     "pair_id": "multi_turn_base_70:1:2",
+     "uv_tokens": 5713,
+     "vu_tokens": 5713
+    },
+    {
+     "pair_id": "multi_turn_base_70:2:3",
+     "uv_tokens": 5774,
+     "vu_tokens": 5774
+    },
+    {
+     "pair_id": "multi_turn_base_70:3:4",
+     "uv_tokens": 5830,
+     "vu_tokens": 5830
+    },
+    {
+     "pair_id": "multi_turn_base_70:6:7",
+     "uv_tokens": 6059,
+     "vu_tokens": 6059
+    },
+    {
+     "pair_id": "multi_turn_base_71:0:1",
+     "uv_tokens": 5593,
+     "vu_tokens": 5593
+    },
+    {
+     "pair_id": "multi_turn_base_71:1:2",
+     "uv_tokens": 5673,
+     "vu_tokens": 5673
+    },
+    {
+     "pair_id": "multi_turn_base_71:5:6",
+     "uv_tokens": 5906,
+     "vu_tokens": 5906
+    },
+    {
+     "pair_id": "multi_turn_base_72:1:2",
+     "uv_tokens": 7553,
+     "vu_tokens": 7553
+    },
+    {
+     "pair_id": "multi_turn_base_72:5:6",
+     "uv_tokens": 7898,
+     "vu_tokens": 7898
+    },
+    {
+     "pair_id": "multi_turn_base_73:1:2",
+     "uv_tokens": 5757,
+     "vu_tokens": 5757
+    },
+    {
+     "pair_id": "multi_turn_base_73:2:3",
+     "uv_tokens": 5813,
+     "vu_tokens": 5813
+    },
+    {
+     "pair_id": "multi_turn_base_74:0:1",
+     "uv_tokens": 8651,
+     "vu_tokens": 8651
+    },
+    {
+     "pair_id": "multi_turn_base_74:2:3",
+     "uv_tokens": 8768,
+     "vu_tokens": 8768
+    },
+    {
+     "pair_id": "multi_turn_base_75:1:2",
+     "uv_tokens": 9122,
+     "vu_tokens": 9122
+    },
+    {
+     "pair_id": "multi_turn_base_76:0:1",
+     "uv_tokens": 8895,
+     "vu_tokens": 8895
+    },
+    {
+     "pair_id": "multi_turn_base_77:0:1",
+     "uv_tokens": 8836,
+     "vu_tokens": 8836
+    },
+    {
+     "pair_id": "multi_turn_base_77:1:2",
+     "uv_tokens": 8928,
+     "vu_tokens": 8928
+    },
+    {
+     "pair_id": "multi_turn_base_78:0:1",
+     "uv_tokens": 8963,
+     "vu_tokens": 8963
+    },
+    {
+     "pair_id": "multi_turn_base_79:1:2",
+     "uv_tokens": 5740,
+     "vu_tokens": 5740
+    },
+    {
+     "pair_id": "multi_turn_base_8:2:3",
+     "uv_tokens": 7744,
+     "vu_tokens": 7744
+    },
+    {
+     "pair_id": "multi_turn_base_80:0:1",
+     "uv_tokens": 8586,
+     "vu_tokens": 8586
+    },
+    {
+     "pair_id": "multi_turn_base_80:1:2",
+     "uv_tokens": 8668,
+     "vu_tokens": 8668
+    },
+    {
+     "pair_id": "multi_turn_base_80:5:6",
+     "uv_tokens": 8936,
+     "vu_tokens": 8936
+    },
+    {
+     "pair_id": "multi_turn_base_81:0:1",
+     "uv_tokens": 8674,
+     "vu_tokens": 8674
+    },
+    {
+     "pair_id": "multi_turn_base_81:2:3",
+     "uv_tokens": 8791,
+     "vu_tokens": 8791
+    },
+    {
+     "pair_id": "multi_turn_base_81:4:5",
+     "uv_tokens": 8945,
+     "vu_tokens": 8945
+    },
+    {
+     "pair_id": "multi_turn_base_82:0:1",
+     "uv_tokens": 5687,
+     "vu_tokens": 5687
+    },
+    {
+     "pair_id": "multi_turn_base_82:1:2",
+     "uv_tokens": 5805,
+     "vu_tokens": 5805
+    },
+    {
+     "pair_id": "multi_turn_base_82:3:4",
+     "uv_tokens": 5917,
+     "vu_tokens": 5917
+    },
+    {
+     "pair_id": "multi_turn_base_82:5:6",
+     "uv_tokens": 6034,
+     "vu_tokens": 6034
+    },
+    {
+     "pair_id": "multi_turn_base_83:0:1",
+     "uv_tokens": 5674,
+     "vu_tokens": 5674
+    },
+    {
+     "pair_id": "multi_turn_base_83:2:3",
+     "uv_tokens": 5791,
+     "vu_tokens": 5791
+    },
+    {
+     "pair_id": "multi_turn_base_84:0:1",
+     "uv_tokens": 5640,
+     "vu_tokens": 5640
+    },
+    {
+     "pair_id": "multi_turn_base_84:1:2",
+     "uv_tokens": 5701,
+     "vu_tokens": 5701
+    },
+    {
+     "pair_id": "multi_turn_base_84:2:3",
+     "uv_tokens": 5757,
+     "vu_tokens": 5757
+    },
+    {
+     "pair_id": "multi_turn_base_85:0:1",
+     "uv_tokens": 5611,
+     "vu_tokens": 5611
+    },
+    {
+     "pair_id": "multi_turn_base_85:1:2",
+     "uv_tokens": 5657,
+     "vu_tokens": 5657
+    },
+    {
+     "pair_id": "multi_turn_base_85:2:3",
+     "uv_tokens": 5729,
+     "vu_tokens": 5729
+    },
+    {
+     "pair_id": "multi_turn_base_85:4:5",
+     "uv_tokens": 5831,
+     "vu_tokens": 5831
+    },
+    {
+     "pair_id": "multi_turn_base_85:5:6",
+     "uv_tokens": 5887,
+     "vu_tokens": 5887
+    },
+    {
+     "pair_id": "multi_turn_base_86:0:1",
+     "uv_tokens": 8881,
+     "vu_tokens": 8881
+    },
+    {
+     "pair_id": "multi_turn_base_86:1:2",
+     "uv_tokens": 8937,
+     "vu_tokens": 8937
+    },
+    {
+     "pair_id": "multi_turn_base_86:3:4",
+     "uv_tokens": 9097,
+     "vu_tokens": 9097
+    },
+    {
+     "pair_id": "multi_turn_base_86:5:6",
+     "uv_tokens": 9268,
+     "vu_tokens": 9268
+    },
+    {
+     "pair_id": "multi_turn_base_87:2:3",
+     "uv_tokens": 5834,
+     "vu_tokens": 5834
+    },
+    {
+     "pair_id": "multi_turn_base_87:3:4",
+     "uv_tokens": 5890,
+     "vu_tokens": 5890
+    },
+    {
+     "pair_id": "multi_turn_base_88:1:2",
+     "uv_tokens": 8947,
+     "vu_tokens": 8947
+    },
+    {
+     "pair_id": "multi_turn_base_88:2:3",
+     "uv_tokens": 9087,
+     "vu_tokens": 9087
+    },
+    {
+     "pair_id": "multi_turn_base_89:0:1",
+     "uv_tokens": 5603,
+     "vu_tokens": 5603
+    },
+    {
+     "pair_id": "multi_turn_base_89:1:2",
+     "uv_tokens": 5681,
+     "vu_tokens": 5681
+    },
+    {
+     "pair_id": "multi_turn_base_89:5:6",
+     "uv_tokens": 5947,
+     "vu_tokens": 5947
+    },
+    {
+     "pair_id": "multi_turn_base_90:0:1",
+     "uv_tokens": 8863,
+     "vu_tokens": 8863
+    },
+    {
+     "pair_id": "multi_turn_base_90:1:2",
+     "uv_tokens": 8924,
+     "vu_tokens": 8924
+    },
+    {
+     "pair_id": "multi_turn_base_90:2:3",
+     "uv_tokens": 8980,
+     "vu_tokens": 8980
+    },
+    {
+     "pair_id": "multi_turn_base_90:5:6",
+     "uv_tokens": 9138,
+     "vu_tokens": 9138
+    },
+    {
+     "pair_id": "multi_turn_base_90:6:7",
+     "uv_tokens": 9237,
+     "vu_tokens": 9237
+    },
+    {
+     "pair_id": "multi_turn_base_91:0:1",
+     "uv_tokens": 7529,
+     "vu_tokens": 7529
+    },
+    {
+     "pair_id": "multi_turn_base_92:3:4",
+     "uv_tokens": 5882,
+     "vu_tokens": 5882
+    },
+    {
+     "pair_id": "multi_turn_base_92:6:7",
+     "uv_tokens": 6101,
+     "vu_tokens": 6101
+    },
+    {
+     "pair_id": "multi_turn_base_93:1:2",
+     "uv_tokens": 5712,
+     "vu_tokens": 5712
+    },
+    {
+     "pair_id": "multi_turn_base_93:2:3",
+     "uv_tokens": 5768,
+     "vu_tokens": 5768
+    },
+    {
+     "pair_id": "multi_turn_base_93:4:5",
+     "uv_tokens": 5932,
+     "vu_tokens": 5932
+    },
+    {
+     "pair_id": "multi_turn_base_94:2:3",
+     "uv_tokens": 5825,
+     "vu_tokens": 5825
+    },
+    {
+     "pair_id": "multi_turn_base_94:3:4",
+     "uv_tokens": 5919,
+     "vu_tokens": 5919
+    },
+    {
+     "pair_id": "multi_turn_base_95:3:4",
+     "uv_tokens": 7713,
+     "vu_tokens": 7713
+    },
+    {
+     "pair_id": "multi_turn_base_96:0:1",
+     "uv_tokens": 5675,
+     "vu_tokens": 5675
+    },
+    {
+     "pair_id": "multi_turn_base_96:3:4",
+     "uv_tokens": 5856,
+     "vu_tokens": 5856
+    },
+    {
+     "pair_id": "multi_turn_base_97:0:1",
+     "uv_tokens": 7476,
+     "vu_tokens": 7476
+    },
+    {
+     "pair_id": "multi_turn_base_97:1:2",
+     "uv_tokens": 7583,
+     "vu_tokens": 7583
+    },
+    {
+     "pair_id": "multi_turn_base_97:5:6",
+     "uv_tokens": 7865,
+     "vu_tokens": 7865
+    },
+    {
+     "pair_id": "multi_turn_base_98:4:5",
+     "uv_tokens": 8904,
+     "vu_tokens": 8904
+    },
+    {
+     "pair_id": "multi_turn_base_99:3:4",
+     "uv_tokens": 5882,
+     "vu_tokens": 5882
+    }
+   ]
+  }
+ }
+}

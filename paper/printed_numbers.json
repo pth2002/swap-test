@@ -1,0 +1,503 @@
+{
+ "tables": {
+  "table_1": {
+   "Hammer2.1-7B": ["50.2", "50.2", "43.8", "30", "12.9", "8.5", "17.6", "15", "15", "24", "47", "6", "186", "1"],
+   "Qwen3-8B": ["67.4", "67.8", "63.5", "19", "8.2", "4.9", "11.8", "9", "10", "14", "49", "5", "184", "1"],
+   "ToolACE-2-8B": ["70.0", "66.1", "63.9", "19", "8.2", "4.4", "12.2", "14", "5", "15", "51", "4", "182", "1"],
+   "Granite-3.1-8B": ["12.4", "10.7", "7.7", "18", "7.7", "4.2", "11.9", "11", "7", "18", "152", "0", "81", "1"],
+   "Qwen3-4B": ["66.1", "61.8", "60.5", "16", "6.9", "4.0", "10.0", "13", "3", "11", "42", "5", "191", "1"],
+   "Functionary-v3.1": ["67.0", "64.4", "63.5", "10", "4.3", "1.9", "6.9", "8", "2", "8", "44", "2", "189", "2"],
+   "watt-tool-8B": ["84.1", "83.3", "81.5", "10", "4.3", "1.4", "7.8", "6", "4", "7", "12", "3", "221", "0"],
+   "xLAM-2-8B": ["94.0", "93.1", "93.1", "2", "0.9", "0.0", "2.1", "2", "0", "1", "12", "1", "221", "0"],
+   "Hammer, full-precision weights": ["45.1", "45.5", "39.5", "27", "11.6", "7.6", "16.0", "13", "14", "26", "45", "1", "188", "n/a"],
+   "Hammer, native history format": ["44.2", "43.8", "39.1", "23", "9.9", "6.1", "14.1", "12", "11", "20", "45", "3", "188", "n/a"],
+   "xLAM, full-precision weights": ["93.1", "93.6", "92.7", "3", "1.3", "0.0", "2.9", "1", "2", "2", "20", "1", "213", "n/a"],
+   "Claude Sonnet 5.5, high reasoning effort": ["85.4", "88.0", "85.0", "8", "3.4", "1.3", "5.9", "1", "7", "3", "44", "5", "189", "6"],
+   "Qwen3-32B": ["83.7", "79.0", "76.8", "21", "9.0", "5.1", "13.1", "16", "5", "15", "33", "6", "200", "0"],
+   "DeepSeek-V4-Flash (API)": ["82.0", "82.4", "76.4", "27", "11.6", "7.3", "16.0", "13", "14", "8", "36", "19", "197", "20"],
+   "GPT-6.1-sol (API)": ["84.1", "85.0", "80.7", "18", "7.7", "4.1", "11.8", "8", "10", "8", "40", "10", "193", "11"],
+   "Claude Sonnet 5.5 (API)": ["88.0", "89.3", "86.7", "9", "3.9", "1.7", "6.5", "3", "6", "7", "43", "2", "190", "5"]
+  },
+  "table_2": {
+   "pairs": ["116", "37", "36", "20", "24", "113", "120"],
+   "tasks": ["47", "29", "29", "13", "21", "62", "100"],
+   "Hammer2.1-7B": ["19", "3", "2", "3", "3", "25", "5"],
+   "Qwen3-8B": ["8", "2", "4", "2", "3", "8", "11"],
+   "ToolACE-2-8B": ["8", "6", "1", "2", "2", "14", "5"],
+   "Granite-3.1-8B": ["3", "9", "3", "0", "3", "0", "18"],
+   "Qwen3-4B": ["8", "3", "3", "2", "0", "6", "10"],
+   "Functionary-v3.1": ["3", "2", "2", "0", "3", "8", "2"],
+   "watt-tool-8B": ["5", "3", "0", "0", "2", "7", "3"],
+   "xLAM-2-8B": ["1", "1", "0", "0", "0", "1", "1"],
+   "Qwen3-32B": ["15", "2", "1", "2", "1", "15", "6"]
+  },
+  "table_3": {
+   "Qwen3-32B": ["80.3", "74.2", "12.1", "6.7", "5.4", "2.9", "8.0"],
+   "Hammer2.1-7B": ["37.7", "26.2", "23.0", "21.2", "1.8", "0.5", "3.3"],
+   "xLAM-2-8B": ["92.3", "90.4", "3.8", "3.3", "0.5", "-0.3", "1.6"],
+   "DeepSeek-V4-Flash": ["82.0", "75.5", "12.9", "9.9", "3.0", "0.7", "5.7"],
+   "Claude Sonnet 5.5": ["88.5", "86.5", "4.1", "2.4", "1.7", "0.4", "3.6"],
+   "GPT-6.1-sol": ["82.7", "79.2", "7.1", "5.8", "1.3", "-0.6", "3.5"],
+   "three API models": ["84.4", "80.4", "8.0", "6.0", "2.0", "0.9", "3.2"]
+  },
+  "table_4": {
+   "divergence": ["33.7", "29.7", "37.6", "44.1", "38.8", "49.5", "34.1", "29.3", "39.2"],
+   "harmless": ["3.6", "2.2", "5.2", "15.6", "11.9", "19.2", "11.1", "8.0", "14.3"],
+   "wording": ["0.0", "10.5", "11.4"],
+   "harmful": ["30.1", "26.3", "33.9", "18.0", "13.7", "22.4", "11.7", "8.3", "15.2"],
+   "next-decision failure, h_uv": ["46.0", "18.4", "10.1"],
+   "next-decision failure, h_vu": ["36.7", "11.8", "7.5"],
+   "h_vu minus h_uv": ["-9.2", "-13.3", "-5.2", "-6.6", "-9.5", "-4.0", "-2.6", "-5.1", "-0.3"]
+  },
+  "table_5": {
+   "Hammer2.1-7B": ["47.7", "47.7", "76.2", "95.0", "18", "32", "35", "52.6"],
+   "xLAM-2-8B": ["41.8", "50.6", "45.6", "59.4", "42", "50", "52", "57.0"],
+   "Qwen3-4B": ["44.8", "49.4", "42.3", "56.1", "44", "46", "45", "66.1"],
+   "Functionary-v3.1": ["36.0", "55.6", "44.8", "63.2", "44", "52", "53", "57.9"],
+   "watt-tool-8B": ["56.1", "33.5", "29.3", "40.6", "28", "34", "33", "66.3"],
+   "ToolACE-2-8B": ["9.2", "51.0", "75.3", "91.6", "71", "86", "87", "50.8"],
+   "Ministral-8B": ["13.0", "32.6", "71.5", "87.0", "69", "74", "75", "61.5"],
+   "Qwen3-32B": ["74.1", "16.7", "15.5", "21.8", "17", "18", "18", "65.0"],
+   "DeepSeek-V4-Flash": ["31.8", "45.2", "61.5", "45.6", "26.8", "67.8", "53.1", "43", "46", "43", "66.7"],
+   "GPT-6.1-sol": ["73.2", "78.7", "14.6", "11.7", "12.6", "18.0", "19.2", "15", "19", "21", "68.6"],
+   "Claude Sonnet 5.5": ["87.9", "90.4", "9.2", "6.3", "7.9", "12.6", "11.7", "9", "7", "8", "77.3"]
+  },
+  "table_6": {
+   "Hammer2.1-7B": ["52.8", "101", "63", "6", "0"],
+   "Qwen3-8B": ["62.3", "33", "24", "2", "1"],
+   "ToolACE-2-8B": ["67.3", "9", "8", "0", "0"],
+   "Granite-3.1-8B": ["31.8", "164", "93", "0", "0"],
+   "Qwen3-4B": ["65.8", "18", "13", "1", "0"],
+   "Functionary-v3.1": ["60.6", "83", "54", "8", "0"],
+   "watt-tool-8B": ["81.1", "19", "19", "0", "0"],
+   "xLAM-2-8B": ["90.7", "24", "19", "2", "0"],
+   "all eight": ["451", "293", "19", "1"],
+   "Qwen3-32B": ["72.9", "22", "16", "4", "0"],
+   "DeepSeek-V4-Flash": ["86.3", "187", "179", "21", "15"],
+   "GPT-6.1-sol": ["82.9", "101", "98", "3", "3"],
+   "Claude Sonnet 5.5": ["88.9", "217", "194", "6", "1"]
+  },
+  "table_7": {
+   "Hammer2.1-7B": ["45.9", "52.5", "72.9", "69.1", "55.0", "59.6"],
+   "Qwen3-32B": ["11.2", "19.8", "59.8", "48.7", "34.9", "50.3"],
+   "xLAM-2-8B": ["6.5", "13.1", "45.7", "25.9", "41.1", "46.9"]
+  }
+ },
+ "text": {
+  "intro_flips": {
+   "section": "1 Introduction",
+   "sentence": "Eight open models of up to 8B parameters end the turn differently in 1% to 13% of 233 certified pairs",
+   "printed": ["1", "13", "233"]
+  },
+  "intro_rerun": {
+   "section": "1 Introduction",
+   "sentence": "A rerun of the identical history changes at most two pairs per model.",
+   "printed": ["2"]
+  },
+  "intro_hammer": {
+   "section": "1 Introduction",
+   "sentence": "one model flips 30 pairs and still succeeds on 50.2% of pairs from either order",
+   "printed": ["30", "50.2"]
+  },
+  "intro_hammer_r": {
+   "section": "1 Introduction",
+   "sentence": "the share of pairs that succeed from both orders, is 43.8%",
+   "printed": ["43.8"]
+  },
+  "intro_worst": {
+   "section": "1 Introduction",
+   "sentence": "open models fail up to 19 points more often under the worst order of each triple than under the order in the dataset",
+   "printed": ["19"]
+  },
+  "certification_audit": {
+   "section": "2 Equivalent Histories and the Swap Test",
+   "sentence": "A blind audit of 50 certified pairs, drawn before any model output existed, confirmed all 50.",
+   "printed": ["50", "50"]
+  },
+  "prompt_lengths": {
+   "section": "2 Equivalent Histories and the Swap Test",
+   "sentence": "Prompt token counts are equal on both sides for all 694 single-turn and 233 multi-turn pairs",
+   "printed": ["694", "233"]
+  },
+  "harmful_audit": {
+   "section": "2 Equivalent Histories and the Swap Test",
+   "sentence": "A blind audit confirmed 49 of 50 sampled harmful cases for Hammer.",
+   "printed": ["49", "50"]
+  },
+  "adjacent_pairs": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The 200 tasks of BFCL's base multi-turn category contain 418 pairs of adjacent calls within a turn",
+   "printed": ["200", "418"]
+  },
+  "adjacent_labels": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "256 pairs commute, 32 depend on each other, and 130 raise an error or time out",
+   "printed": ["256", "32", "130"]
+  },
+  "no_later_decision": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Of the 256 pairs, 23 end their task and leave no later decision to compare.",
+   "printed": ["256", "23"]
+  },
+  "rollout_pairs": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The rollouts use the other 233 pairs, over 127 tasks with one to five pairs each.",
+   "printed": ["233", "127", "1", "5"]
+  },
+  "steps": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Further calls in the same turn follow the pair in 113 cases, and the next user message follows it in 120.",
+   "printed": ["113", "120"]
+  },
+  "open_flips": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Each of the eight open models flips between 2 and 30 of its 233 pairs, and the rerun control flips at most two pairs per model.",
+   "printed": ["2", "30", "233", "2"]
+  },
+  "full_precision": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "With full-precision (BF16) weights Hammer flips 27 pairs and xLAM flips 3, against 30 and 2 with 4-bit weights.",
+   "printed": ["27", "3", "30", "2"]
+  },
+  "native_history": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Hammer still flips 23 pairs",
+   "printed": ["23"]
+  },
+  "hammer_success": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Hammer succeeds on 50.2% of pairs from either order because 15 pairs succeed from the dataset order alone and 15 from the swapped order alone.",
+   "printed": ["50.2", "15", "15"]
+  },
+  "hammer_r_gap": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "its order-robust success is 43.8%, 6.4 points below that rate",
+   "printed": ["43.8", "6.4"]
+  },
+  "r_gaps": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "order-robust success is 3.4 to 6.0 points below the success rate from the dataset order",
+   "printed": ["3.4", "6.0"]
+  },
+  "qwen4b_swap": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "the swap also lowers the success rate by 4.3 points because 13 of its 16 flips go against the swapped order",
+   "printed": ["4.3", "13", "16"]
+  },
+  "ratio_range": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "For xLAM the ratio is 0.07, for the other tool-tuned and Qwen3 models it is 0.10 to 0.26, and for Granite it is 0.38.",
+   "printed": ["0.07", "0.10", "0.26", "0.38"]
+  },
+  "ratio_pairs": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Qwen3-8B and Functionary both succeed on 67% of pairs, at F/E of 0.19 and 0.10",
+   "printed": ["67", "0.19", "0.10"]
+  },
+  "qwen32b_flips": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Qwen3-32B flips 21 pairs, and its rerun control flips none.",
+   "printed": ["21", "0"]
+  },
+  "qwen32b_sides": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "16 pairs succeed from the dataset order alone and 5 from the swapped order alone",
+   "printed": ["16", "5"]
+  },
+  "qwen32b_success": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "falls from 83.7 to 79.0% under the swap, and its order-robust success is 76.8%",
+   "printed": ["83.7", "79.0", "76.8"]
+  },
+  "qwen32b_ratio": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "yet its F/E of 0.30 is second to Granite's alone",
+   "printed": ["0.30"]
+  },
+  "sampling_within": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Two samples from the same order already disagree in 21.2% of cases for Hammer.",
+   "printed": ["21.2"]
+  },
+  "sampling_excess": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "by 5.4 points for Qwen3-32B and 1.8 points for Hammer",
+   "printed": ["5.4", "1.8"]
+  },
+  "sampling_xlam": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "For xLAM the excess is 0.5 points with an interval that includes zero, in line with its 2 flips under greedy decoding.",
+   "printed": ["0.5", "2"]
+  },
+  "api_success": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The three API models succeed on 82 to 89% of pairs.",
+   "printed": ["82", "89"]
+  },
+  "api_rerun": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "flips 5 to 20 pairs per model",
+   "printed": ["5", "20"]
+  },
+  "api_flips": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The swap flips 27 pairs against 20 in the rerun control for DeepSeek-V4-Flash, 18 against 11 for GPT-6.1-sol, and 9 against 5 for Claude Sonnet 5.5.",
+   "printed": ["27", "20", "18", "11", "9", "5"]
+  },
+  "api_excess": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Over the 699 pairs of the three models, outcomes change 2.0 points more often between the orders than within an order.",
+   "printed": ["699", "2.0"]
+  },
+  "api_excess_each": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The excess is clear for DeepSeek-V4-Flash at 3.0 points and for Claude Sonnet 5.5 at 1.7 points. For GPT-6.1-sol it is 1.3 points",
+   "printed": ["3.0", "1.7", "1.3"]
+  },
+  "reasoning": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "the model reasons before 41% of its steps instead of 17%, with 39 reasoning tokens per step against 13",
+   "printed": ["41", "17", "39", "13"]
+  },
+  "high_effort": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "The swap then flips 8 pairs against 6 in the rerun control",
+   "printed": ["8", "6"]
+  },
+  "first_decision_count": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "pairs with a diverging first decision account for 98 of the 124 flips",
+   "printed": ["98", "124"]
+  },
+  "first_decision_rate": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Such pairs flip at a rate of 24.0%, against 1.8% for pairs with agreeing first decisions.",
+   "printed": ["24.0", "1.8"]
+  },
+  "first_decision_32b": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "For Qwen3-32B, 15 of the 21 flips start with a diverging first decision.",
+   "printed": ["15", "21"]
+  },
+  "vehicle": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Vehicle control holds 116 of the 233 pairs and 19 of Hammer's 30 flips",
+   "printed": ["116", "233", "19", "30"]
+  },
+  "hammer_steps": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "Hammer's pairs flip in 22.1% of cases when further calls follow in the same turn, but in 4.2% when a new user message follows.",
+   "printed": ["22.1", "4.2"]
+  },
+  "granite_steps": {
+   "section": "3 Turn Outcomes under Both Orders",
+   "sentence": "all 18 of its flips occur after a new user message",
+   "printed": ["18"]
+  },
+  "single_pairs": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "we certify 694 pairs over 262 tasks",
+   "printed": ["694", "262"]
+  },
+  "gate_three": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "the three models reach 97.8 to 99.5% and 82.0 to 85.3%",
+   "printed": ["97.8", "99.5", "82.0", "85.3"]
+  },
+  "harmful_rates": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "For 30.1% of Hammer's pairs and 18.0% of xLAM's, the divergence is harmful.",
+   "printed": ["30.1", "18.0"]
+  },
+  "hammer_stop": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "the other ends the turn in 170 of its 209 harmful pairs",
+   "printed": ["170", "209"]
+  },
+  "failure_change": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "by 9.2, 6.6 and 2.6 points",
+   "printed": ["9.2", "6.6", "2.6"]
+  },
+  "sampled_decisions": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "The pooled harmful divergence rate is 28.7% for Hammer, 18.3% for xLAM and 16.3% for Qwen3-4B, close to the greedy rates of 34.0, 17.0 and 14.0% on the same pairs.",
+   "printed": ["28.7", "18.3", "16.3", "34.0", "17.0", "14.0"]
+  },
+  "gate_five": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "with format accuracy of 94.3 to 100% and task accuracy of 80.5 to 88.2%",
+   "printed": ["94.3", "100", "80.5", "88.2"]
+  },
+  "harmful_spread": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "The harmful divergence rates spread from 11.4% for watt-tool to 82.7% for Granite",
+   "printed": ["11.4", "82.7"]
+  },
+  "call_selection": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "The call-selection rate lies between 4.0 and 6.8% for six of the seven models that issue calls, with Hammer at 13.8%.",
+   "printed": ["4.0", "6.8", "7", "13.8"]
+  },
+  "continue_or_stop": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "accounts for 157 of ToolACE-2's 328 harmful pairs and 170 of Hammer's 209",
+   "printed": ["157", "328", "170", "209"]
+  },
+  "error_gap": {
+   "section": "4 The Next Decision after Each Order",
+   "sentence": "by 17 to 69 points",
+   "printed": ["17", "69"]
+  },
+  "triples": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "239 triples over 61 tasks",
+   "printed": ["239", "61"]
+  },
+  "identical_range": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "For the seven models of up to 8B, 9 to 56% of triples yield the same decision after all six orders.",
+   "printed": ["9", "56"]
+  },
+  "worst_gap": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "The worst order of each triple fails 11 to 19 points more often than the dataset order: 95.0% against 76.2% for Hammer and 59.4% against 45.6% for xLAM.",
+   "printed": ["11", "19", "95.0", "76.2", "59.4", "45.6"]
+  },
+  "one_random_swap": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "one of them chosen at random finds 27 to 49%.",
+   "printed": ["27", "49"]
+  },
+  "qwen32b_orders": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "with 16.7% of triples order-dependent and a worst order 6.3 points above the dataset order",
+   "printed": ["16.7", "6.3"]
+  },
+  "deepseek_reruns": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "with 45.2% of triples identical",
+   "printed": ["45.2"]
+  },
+  "deepseek_orders": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "61.5% of triples are order-dependent against 45.6% across reruns, and the worst order fails 14.6 points more often than the worst rerun",
+   "printed": ["61.5", "45.6", "14.6"]
+  },
+  "position_mean": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "with a difference of 0.9 points",
+   "printed": ["0.9"]
+  },
+  "position_models": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "ToolACE-2 (6.0 points), Hammer (3.9) and Ministral (3.1) lean toward the nearer swap, and the other five models differ by at most 2.8 points in either direction.",
+   "printed": ["6.0", "3.9", "3.1", "2.8"]
+  },
+  "repeated_calls": {
+   "section": "5 All Six Orders of Three Calls",
+   "sentence": "it repeats the earlier one in 45 of 55 cases",
+   "printed": ["45", "55"]
+  },
+  "turns": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "742 turns in the 200 multi-turn tasks",
+   "printed": ["742"]
+  },
+  "own_flips": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Of the 293 eligible turns of the eight open models, 19 flip under the reverse order, against one in the rerun control.",
+   "printed": ["293", "19", "1"]
+  },
+  "own_flips_models": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Functionary accounts for eight of the flips and Hammer for six",
+   "printed": ["8", "6"]
+  },
+  "eligible_share": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Eligible turns make up 1 to 13% of a model's turns",
+   "printed": ["1", "13"]
+  },
+  "flip_share": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Over the eight models, the 19 flips are 0.3% of all turns.",
+   "printed": ["19", "0.3"]
+  },
+  "api_eligible": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "13 to 26% of their turns are eligible, and Claude Sonnet 5.5 has 194 eligible turns of 742",
+   "printed": ["13", "26", "194", "742"]
+  },
+  "qwen32b_own": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "4 of its 16 eligible turns flip, with none in the rerun control",
+   "printed": ["4", "16", "0"]
+  },
+  "claude_own": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Claude Sonnet 5.5 flips 6 eligible turns against one in the rerun control.",
+   "printed": ["6", "1"]
+  },
+  "api_own": {
+   "section": "6 The Agent's Own Parallel Calls",
+   "sentence": "Over the three API models, the reverse order flips 30 turns and the rerun control flips 19.",
+   "printed": ["30", "19"]
+  },
+  "flip_rate_split": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "pairs with a diverging first decision flip in 24.0% of cases, against 1.8% for the other pairs",
+   "printed": ["24.0", "1.8"]
+  },
+  "failure_split": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "the dataset order fails in 35.9% of diverging pairs against 4.6% of the others for xLAM. For Qwen3-4B, the two rates are 24.1% and 2.8%",
+   "printed": ["35.9", "4.6", "24.1", "2.8"]
+  },
+  "auroc": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "divergence reaches 0.76 for both models, slightly above low first-token probability at 0.74 and 0.71",
+   "printed": ["0.76", "0.74", "0.71"]
+  },
+  "stop_rule": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "The rule reaches an AUROC of 0.80 against 0.61 for divergence, and the two together find 96% of Hammer's failures.",
+   "printed": ["0.80", "0.61", "96"]
+  },
+  "greedy_reruns": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "over the eight open models, reruns flip 7 pairs and swaps flip 124.",
+   "printed": ["7", "124"]
+  },
+  "retry_recall": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "with 50.3% against 34.9% for Qwen3-32B",
+   "printed": ["50.3", "34.9"]
+  },
+  "retry_precision": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "with 59.8% against 48.7% for the same model",
+   "printed": ["59.8", "48.7"]
+  },
+  "confidence": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "is the successful one in 76.3% of these pairs for xLAM, but in 23.4% for Hammer",
+   "printed": ["76.3", "23.4"]
+  },
+  "early_stop": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "Hammer's failing order stops early in 158 of its 188 such pairs.",
+   "printed": ["158", "188"]
+  },
+  "confident_stop": {
+   "section": "7 Divergence and Confidence as Failure Signals",
+   "sentence": "In 124 of these 158 pairs, the short answer of the failing order starts with the more probable first token.",
+   "printed": ["124", "158"]
+  },
+  "ranking": {
+   "section": "8 Order Stability in Agent Evaluation",
+   "sentence": "The median Spearman correlation with the full ranking is 0.89.",
+   "printed": ["0.89"]
+  }
+ }
+}
